@@ -3,11 +3,8 @@ import { ref, computed } from 'vue'
 import { daysData } from '@/data/daysData'
 import type { DayPlan } from '@/types/itinerary'
 import ItineraryMilestoneCard from '@/components/ItineraryMilestoneCard.vue'
+import DailyItineraryBanner from '@/components/DailyItineraryBanner.vue'
 import TransitStrategyBox from '@/components/TransitStrategyBox.vue'
-import SapporoTvTowerIllustration from '@/components/illustrations/SapporoTvTowerIllustration.vue'
-import OtaruGasLampIllustration from '@/components/illustrations/OtaruGasLampIllustration.vue'
-import TeineSkiIllustration from '@/components/illustrations/TeineSkiIllustration.vue'
-import RapidAirportTrainIllustration from '@/components/illustrations/RapidAirportTrainIllustration.vue'
 
 const activeDayIndex = ref(0)
 
@@ -22,11 +19,6 @@ const activeDay = computed<DayPlan>(() => {
 const getThemeShort = (themeZh: string): string => {
   const parts = themeZh.split('｜')
   return (parts[0] || themeZh).trim()
-}
-
-const getStayShort = (name: string): string => {
-  const parts = name.split('(')
-  return (parts[0] || name).trim()
 }
 
 const selectDay = (index: number) => {
@@ -65,38 +57,8 @@ const selectDay = (index: number) => {
 
       <!-- Active Day Animated Content Container -->
       <div :key="activeDay.day" class="day-content-wrapper anim-bounce-in">
-        <!-- Day Banner Header -->
-        <div class="day-hero-banner">
-          <div class="day-title-block">
-            <div class="day-badge-row">
-              <span class="day-badge">DAY 0{{ activeDay.day }} · {{ activeDay.weekday }}</span>
-              <span class="stay-badge">旅宿：{{ getStayShort(activeDay.accommodationName) }}</span>
-            </div>
-            <h3 class="day-theme-zh">{{ activeDay.themeZh }}</h3>
-            <h4 class="day-theme-en">{{ activeDay.themeEn }}</h4>
-            <p class="day-quote">「{{ activeDay.quote }}」</p>
-          </div>
-
-          <!-- Day Featured Illustration in Polaroid Frame -->
-          <div class="day-art-polaroid polaroid-card">
-            <SapporoTvTowerIllustration v-if="activeDay.day === 1" />
-            <OtaruGasLampIllustration v-else-if="activeDay.day === 2" />
-            <TeineSkiIllustration v-else-if="activeDay.day >= 3 && activeDay.day <= 5" />
-            <RapidAirportTrainIllustration v-else />
-
-            <div class="day-art-caption">
-              <span class="art-tag">Editorial Feature</span>
-              <span v-if="activeDay.day === 1" class="art-title">大通公園白色燈樹節與電視塔</span>
-              <span v-else-if="activeDay.day === 2" class="art-title"
-                >小樽百年運河與 63 盞煤氣燈</span
-              >
-              <span v-else-if="activeDay.day >= 3 && activeDay.day <= 5" class="art-title"
-                >手稻山奧林匹亞粉雪與夜間雪道</span
-              >
-              <span v-else class="art-title">琴似直通新千歲機場神級直達車</span>
-            </div>
-          </div>
-        </div>
+        <!-- Day Banner Header Subcomponent -->
+        <DailyItineraryBanner :day-plan="activeDay" />
 
         <!-- Transit Strategy Box Subcomponent -->
         <TransitStrategyBox
@@ -145,29 +107,36 @@ const selectDay = (index: number) => {
   transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
   min-width: 125px;
   text-align: left;
+  color: var(--color-charcoal-main);
+  -webkit-tap-highlight-color: transparent;
 }
 
-.date-tab-btn:hover {
-  border-color: var(--color-morandi-main);
-  background-color: var(--color-cream-warm);
+@media (hover: hover) and (pointer: fine) {
+  .date-tab-btn:hover:not(.tab-active) {
+    border-color: var(--color-morandi-main);
+    background-color: var(--color-cream-warm);
+  }
 }
 
-.tab-active {
-  border-color: var(--color-morandi-dark);
-  background-color: var(--color-morandi-dark);
-  color: var(--color-cream-pure);
-  box-shadow: 0 4px 14px rgba(62, 81, 94, 0.18);
+.date-tab-btn.tab-active,
+.date-tab-btn.tab-active:hover,
+.date-tab-btn.tab-active:focus,
+.date-tab-btn.tab-active:active {
+  border-color: var(--color-morandi-dark) !important;
+  background-color: var(--color-morandi-dark) !important;
+  color: var(--color-cream-pure) !important;
+  box-shadow: 0 4px 14px rgba(62, 81, 94, 0.22);
 }
 
 .tab-day-no {
   font-size: 0.68rem;
   letter-spacing: 0.12em;
   font-weight: 600;
-  opacity: 0.75;
+  color: var(--color-morandi-main);
 }
 
-.tab-active .tab-day-no {
-  color: var(--color-morandi-light);
+.date-tab-btn.tab-active .tab-day-no {
+  color: var(--color-morandi-light) !important;
 }
 
 .tab-date {
@@ -175,12 +144,21 @@ const selectDay = (index: number) => {
   font-size: 1.15rem;
   font-weight: 700;
   line-height: 1;
+  color: var(--color-charcoal-main);
+}
+
+.date-tab-btn.tab-active .tab-date {
+  color: var(--color-cream-pure) !important;
 }
 
 .tab-theme {
   font-size: 0.76rem;
   letter-spacing: 0.02em;
-  opacity: 0.85;
+  color: var(--color-charcoal-light);
+}
+
+.date-tab-btn.tab-active .tab-theme {
+  color: rgba(255, 255, 255, 0.92) !important;
 }
 
 .day-content-wrapper {
@@ -195,97 +173,6 @@ const selectDay = (index: number) => {
   .day-content-wrapper {
     padding: 2.75rem 2.5rem;
   }
-}
-
-.day-hero-banner {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 2rem;
-  align-items: center;
-  padding-bottom: 2.25rem;
-  border-bottom: 1px solid var(--color-mist-light);
-  margin-bottom: 2.25rem;
-}
-
-@media (min-width: 860px) {
-  .day-hero-banner {
-    grid-template-columns: 1.25fr 1fr;
-    gap: 3rem;
-  }
-}
-
-.day-badge-row {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  margin-bottom: 0.75rem;
-}
-
-.day-badge {
-  font-size: 0.72rem;
-  letter-spacing: 0.12em;
-  font-weight: 600;
-  background-color: var(--color-morandi-light);
-  color: var(--color-morandi-dark);
-  padding: 0.2rem 0.6rem;
-  border-radius: var(--radius-sm);
-}
-
-.stay-badge {
-  font-size: 0.72rem;
-  color: var(--color-mist-text);
-}
-
-.day-theme-zh {
-  font-size: 1.75rem;
-  font-weight: 600;
-  margin-bottom: 0.25rem;
-  color: var(--color-charcoal-main);
-}
-
-@media (min-width: 768px) {
-  .day-theme-zh {
-    font-size: 2.1rem;
-  }
-}
-
-.day-theme-en {
-  font-family: var(--font-serif);
-  font-size: 1.1rem;
-  font-style: italic;
-  color: var(--color-morandi-main);
-  margin-bottom: 1rem;
-  font-weight: 400;
-}
-
-.day-quote {
-  font-family: var(--font-serif);
-  font-size: 0.95rem;
-  font-style: italic;
-  line-height: 1.8;
-  color: var(--color-charcoal-light);
-}
-
-.day-art-caption {
-  margin-top: 0.65rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.15rem;
-}
-
-.art-tag {
-  font-size: 0.65rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--color-morandi-main);
-  font-weight: 600;
-}
-
-.art-title {
-  font-family: var(--font-serif);
-  font-size: 0.82rem;
-  color: var(--color-charcoal-light);
 }
 
 .timeline-container {
