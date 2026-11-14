@@ -10,7 +10,7 @@
 - **型別系統**：TypeScript (所有變數、函式參數、API 回傳值皆須嚴格宣告型別，嚴禁使用 `any`，若真不得已須註明原因)
 - **狀態管理**：Pinia (禁止使用 Vuex)
 - **路由**：Vue Router 4
-- **樣式**：Tailwind CSS / SCSS (採用 Scoped 樣式或原子化類別)
+- **樣式與 RWD**：Tailwind CSS / SCSS (採用 Scoped 樣式或原子化類別)；**必須全面落實響應式網頁設計 (RWD)**，確保手機（直/橫向）與電腦桌面端皆有良好的排版與互動體驗
 - **工具鏈與建置**：Vite、pnpm、oxlint / oxfmt、ESLint、Vitest
 - **元件命名**：多單字 PascalCase（例如 `UserProfile.vue`）
 - **函式命名**：camelCase
@@ -25,7 +25,11 @@
 3. **效能與非同步**：
    - 耗時的非同步操作或第三方庫，預期使用 Lazy loading / 異步元件 (Async Components)。
    - 避免在 `computed` 內處理副作用（Side effects）。
-4. **禁止事項**：
+4. **RWD 響應式規範**：
+   - 所有頁面與 UI 元件皆須完整支援手機與電腦螢幕解析度，禁止寫死固定寬度導至水平破版或溢出。
+   - 優先採用彈性容器（Flex / Grid）、百分比或相對單位（rem/em/vw），結合斷點切換版面。
+   - 觸控裝置須考量點擊熱區（Touch Target）與手機端單手操作體驗。
+5. **禁止事項**：
    - 絕對禁止使用 Vue 2 的 Options API（`data()`, `methods`, `watch` 選項式寫法）。
    - 禁止在模板中寫過於複雜的 JavaScript 運算邏輯，請封裝至 `computed` 或函式中。
    - 禁止隨意引入未經確認的 NPM 套件。
