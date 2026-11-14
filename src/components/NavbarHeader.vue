@@ -21,19 +21,35 @@ const toggleMobileMenu = () => {
 const closeMobileMenu = () => {
   isMobileMenuOpen.value = false
 }
+
+const handleNavClick = (event: MouseEvent, href: string) => {
+  event.preventDefault()
+  closeMobileMenu()
+  const target = document.querySelector(href)
+  if (target) {
+    target.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    window.history.pushState(null, '', href)
+  }
+}
 </script>
 
 <template>
   <header class="magazine-navbar">
     <div class="editorial-container nav-inner">
-      <a href="#overview" class="nav-brand">
+      <a href="#overview" class="nav-brand" @click="handleNavClick($event, '#overview')">
         <span class="brand-vol">VOL. 01</span>
         <span class="brand-title">SAPPORO JOURNAL</span>
       </a>
 
       <!-- Desktop Nav Links -->
       <nav class="nav-links-desktop" aria-label="主要導覽">
-        <a v-for="link in navLinks" :key="link.href" :href="link.href" class="nav-link-item">
+        <a
+          v-for="link in navLinks"
+          :key="link.href"
+          :href="link.href"
+          class="nav-link-item"
+          @click="handleNavClick($event, link.href)"
+        >
           {{ link.label }}
         </a>
       </nav>
@@ -86,7 +102,7 @@ const closeMobileMenu = () => {
             :key="link.href"
             :href="link.href"
             class="mobile-nav-link"
-            @click="closeMobileMenu"
+            @click="handleNavClick($event, link.href)"
           >
             {{ link.label }}
           </a>
@@ -225,9 +241,15 @@ const closeMobileMenu = () => {
 }
 
 .mobile-dropdown {
-  background-color: var(--color-cream-pure);
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background-color: rgba(250, 248, 245, 0.98);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--color-mist-border);
-  box-shadow: var(--shadow-paper);
+  box-shadow: 0 14px 28px rgba(36, 34, 32, 0.12);
 }
 
 .mobile-dropdown-inner {

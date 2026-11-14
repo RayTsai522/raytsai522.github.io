@@ -61,4 +61,25 @@ describe('App', () => {
     // The first item should now have box-checked
     expect(wrapper.find('.box-checked').exists()).toBe(true)
   })
+
+  it('toggles mobile menu and closes it on nav item click', async () => {
+    // Mock scrollIntoView in jsdom
+    window.HTMLElement.prototype.scrollIntoView = () => {}
+
+    const wrapper = mount(App)
+    const menuBtn = wrapper.find('.mobile-menu-btn')
+    expect(menuBtn.exists()).toBe(true)
+
+    // Open mobile menu
+    await menuBtn.trigger('click')
+    expect(wrapper.find('.mobile-dropdown').exists()).toBe(true)
+
+    // Click a mobile nav item
+    const mobileLink = wrapper.find('.mobile-nav-link')
+    expect(mobileLink.exists()).toBe(true)
+    await mobileLink.trigger('click')
+
+    // Dropdown should be closed
+    expect(wrapper.find('.mobile-dropdown').exists()).toBe(false)
+  })
 })
