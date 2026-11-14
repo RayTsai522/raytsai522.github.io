@@ -16,7 +16,7 @@ describe('App', () => {
     expect(wrapper.text()).toContain('IT 235')
 
     // Daily Itinerary
-    expect(wrapper.text()).toContain('每日散策行事曆')
+    expect(wrapper.text()).toContain('每日行程')
     expect(wrapper.text()).toContain('DAY 01')
 
     // Accommodations

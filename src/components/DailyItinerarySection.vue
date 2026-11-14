@@ -31,7 +31,7 @@ const selectDay = (index: number) => {
     <div class="editorial-container">
       <div class="section-header">
         <span class="section-label">DAILY ITINERARY</span>
-        <h2 class="section-title">每日散策行事曆</h2>
+        <h2 class="section-title">每日行程</h2>
         <p class="section-subtitle">
           「以日光為度量，踏雪慢行。點選切換日期，展開當日動線與生活軌跡。」
         </p>

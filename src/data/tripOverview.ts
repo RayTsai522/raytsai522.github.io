@@ -7,7 +7,7 @@ import type {
 } from '@/types/itinerary'
 
 export const tripOverview: TripOverview = {
-  title: 'SAPPORO JOURNAL ｜ 札幌冬日散策特刊',
+  title: 'SAPPORO ｜ 札幌冬日散策特刊',
   edition: 'Volume 01 · Special Winter Edition',
   dateRange: '2026-12-11 至 2026-12-16',
   totalDuration: '6 天 5 夜',
@@ -39,7 +39,7 @@ export const flightOutbound: FlightInfo = {
   departure: { airport: '札幌新千歲 (CTS)', time: '11:55' },
   arrival: { airport: '台北桃園 (TPE)', time: '15:35' },
   notes:
-    '琴似站搭 08:22 直達電車 51 分鐘直達機場 B1F。託運後至國內線 2F 採買 Kinotoya 起司塔與伴手禮。',
+    '琴似站搭 08:22 直達電車 51 分鐘直達機場 B1F。託運後至國內線',
   checkInCounter: '新千歲國際線航廈 3F 虎航櫃台（09:25 開櫃，11:10 嚴格關櫃）',
 }
 
@@ -73,8 +73,8 @@ export const accommodations: Accommodation[] = [
 export const preDepartureChecklist: ChecklistItem[] = [
   {
     id: 'pre-01',
-    text: '護照效期確認（距離出發日 6 個月以上）',
-    tip: '全員拍照備份存於手機離線相簿',
+    text: '護照並確認效期',
+    tip: '記得帶',
     checked: false,
   },
   {
@@ -115,8 +115,8 @@ export const preDepartureChecklist: ChecklistItem[] = [
   },
   {
     id: 'pre-08',
-    text: '開通海外刷卡通知與信用卡海外交易權限',
-    tip: '準備雙幣卡或回饋高於 1.5% 之海外消費卡',
+    text: '信用卡',
+    tip: '海外消費回饋高的，或切換權益',
     checked: false,
   },
 ]
@@ -138,31 +138,32 @@ export const packingListCategories: PackingCategory[] = [
     id: 'pack-cat-02',
     categoryName: '手稻滑雪專用配備',
     items: [
-      { id: 'p2-1', text: '專業防風防雪護目鏡（雙層抗霧鏡片）', checked: false },
-      { id: 'p2-2', text: '保暖防風防雪滑雪手套（防水透氣）', checked: false },
+      { id: 'p2-1', text: '專業防風防雪護目鏡', checked: false },
+      { id: 'p2-2', text: '保暖防風防雪滑雪手套', checked: false },
       { id: 'p2-3', text: '吸濕排汗滑雪專用長筒厚襪（2～3 雙）', checked: false },
-      { id: 'p2-4', text: '防寒護耳面罩 / 圍脖（避免高山風凍傷）', checked: false },
-      { id: 'p2-5', text: '防撞防摔褲 / 護膝（保護尾椎與膝蓋）', checked: false },
+      { id: 'p2-4', text: '防寒護耳面罩 / 圍脖', checked: false },
+      { id: 'p2-5', text: '防撞防摔褲 / 護膝 / 護手', checked: false },
+      { id: 'p2-6', text: '雪衣 / 雪褲', checked: false },
     ],
   },
   {
     id: 'pack-cat-03',
     categoryName: '隨身藥品與護理',
     items: [
-      { id: 'p3-1', text: '高保濕面霜、護唇膏（北國暖氣乾燥必備）', checked: false },
-      { id: 'p3-2', text: '暖暖包（一般型＋鞋底專用型各數包）', checked: false },
+      { id: 'p3-1', text: '高保濕面霜、護唇膏', checked: false },
+      { id: 'p3-2', text: '暖暖包', checked: false },
       { id: 'p3-3', text: '個人常備藥（止痛藥、感冒藥、腸胃藥、暈車藥）', checked: false },
-      { id: 'p3-4', text: '人工淚液 / 眼藥水（室內乾燥補充水分）', checked: false },
+      { id: 'p3-4', text: '人工淚液 / 眼藥水', checked: false },
     ],
   },
   {
     id: 'pack-cat-04',
     categoryName: '電器與旅行配件',
     items: [
-      { id: 'p4-1', text: '大容量行動電源（低溫手機電池消耗極快，必隨身攜帶）', checked: false },
-      { id: 'p4-2', text: '多孔快充充電頭＋各規格充電線', checked: false },
-      { id: 'p4-3', text: '可折疊輕量行李袋（回程裝伴手禮托運）', checked: false },
-      { id: 'p4-4', text: '便攜行李電子秤（避免虎航回程超重）', checked: false },
+      { id: 'p4-1', text: '行動電源', checked: false },
+      { id: 'p4-2', text: '充電頭＋各規格充電線', checked: false },
+      { id: 'p4-3', text: '可折疊輕量行李袋', checked: false },
+      { id: 'p4-4', text: '便攜行李電子秤', checked: false },
     ],
   },
 ]

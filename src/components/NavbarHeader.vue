@@ -8,7 +8,7 @@ const isMobileMenuOpen = ref(false)
 const navLinks = [
   { label: '特刊概覽', href: '#overview' },
   { label: '航班資訊', href: '#flights' },
-  { label: '每日散策', href: '#itinerary' },
+  { label: '每日行程', href: '#itinerary' },
   { label: '旅居所', href: '#accommodations' },
   { label: '準備清單', href: '#checklists' },
   { label: '美饌指南', href: '#gourmet' },
