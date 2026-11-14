@@ -1,0 +1,1286 @@
+# ==============================================================================
+# SAPPORO JOURNAL ｜ 北海道札幌六天五夜旅行詳細行程規劃表
+# 專案格式：YAML 1.2
+# 建立日期：2026-11-08 / 行程日期：2026-12-11 ～ 2026-12-16
+# ==============================================================================
+
+trip_overview:
+  title: "SAPPORO JOURNAL ｜ 札幌冬日散策特刊"
+  edition: "Volume 01 · Special Winter Edition"
+  date_range: "2026-12-11 至 2026-12-16"
+  total_duration: "6 天 5 夜"
+  destination: "日本北海道（札幌、小樽及周邊）"
+  travelers:
+    count: 6
+    notes: "全員成人同行。所有交通安排（計程車拆搭 2 台車）與餐廳挑選（排煙佳、可訂位、包廂或獨立大桌）均專為 6 人情境量身設計。"
+  season_and_weather:
+    season: "初冬銀白雪季"
+    temperature: "-1°C ～ 3°C"
+    special_events:
+      - "札幌白色燈樹節 (Sapporo White Illumination) ｜ 大通公園 3～5 丁目幾何水晶光雕"
+      - "慕尼黑聖誕市集 (German Christmas Market in Sapporo) ｜ 大通公園 2 丁目歐風木造小屋"
+
+# ==============================================================================
+# 每日行程規劃 (DAILY ITINERARY)
+# ==============================================================================
+days:
+  # ----------------------------------------------------------------------------
+  # DAY 01 ｜ 2026-12-11 (週五)
+  # ----------------------------------------------------------------------------
+  - day: 1
+    date: "2026-12-11"
+    weekday: "Friday"
+    status: "confirmed"
+    theme_en: "Winter Prelude & Amber Glow"
+    theme_zh: "雪境序曲 ｜ 市區微光與香料熱氣"
+    quote: "踏入北國清冽的冬日空氣中，琥珀色的街燈倒映在初落的白雪上。第一天，我們以最溫潤的節奏安頓自己。"
+
+    # 航班資訊
+    flight:
+      airline: "台灣虎航 (Tigerair Taiwan)"
+      flight_number: "IT 234"
+      departure:
+        airport: "台北桃園國際機場 (TPE)"
+        time: "06:20"
+      arrival:
+        airport: "札幌新千歲機場 (CTS)"
+        time: "10:55"
+      notes: "廉價航空無免費機上餐，登機前可備簡便輕食。預計通關、提領行李約需 45～60 分鐘。"
+
+    # 機場至札幌市區 JR 鐵路方案
+    airport_transit:
+      method: "JR 快速機場號 (Rapid Airport)"
+      boarding_station: "新千歲機場站 (國內線航廈 B1F)"
+      destination_station: "JR 札幌站"
+      ic_card:
+        suica_supported: true
+        notes: "實體 Suica、Apple Pay 數位西瓜卡、ICOCA、Kitaca 全線進出閘門嗶卡即過，免排隊買紙本票。"
+        fare: 1150 # 日圓
+      car_configuration:
+        free_seating: "第 1、2、3、5、6 節車廂為自由席（刷卡直上車）"
+        reserved_seating: "第 4 節車廂為「u-seat 指定席」（需額外加購 840 日圓指定席券）"
+      recommended_trains:
+        - priority: "首選推薦"
+          number: "快速機場 71 號 (Rapid Airport 71)"
+          departure: "12:20"
+          arrival: "12:58"
+          duration: "38 分鐘"
+          notes: "出關順暢的首選，停靠站少，直達市中心。"
+        - priority: "備選方案一"
+          number: "快速機場 73 號 (Rapid Airport 73)"
+          departure: "12:29"
+          arrival: "13:07"
+          duration: "38 分鐘"
+          notes: "僅相隔 9 分鐘，若入境審查排隊稍久可無縫接軌。"
+        - priority: "極速救星"
+          number: "特別快速 77 號 (Special Rapid 77)"
+          departure: "12:50"
+          arrival: "13:23"
+          duration: "33 分鐘"
+          notes: "全線僅停靠南千歲與新札幌，33 分鐘極速抵達。"
+
+    # 抵達 JR 札幌站後 ➔ 前往飯店接駁雙方案
+    city_to_hotel_transit:
+      option_a_taxi:
+        recommended: true
+        name: "計程車直達 (Taxi)"
+        tag: "6 人大行李最省力首選"
+        route: "JR 札幌站南口排班處 ➔ 直達飯店門口（中央區南2條西7丁目）"
+        duration: "約 7～10 分鐘"
+        estimated_fare: "約 900～1,200 日圓 / 台（6 人分成 2 台車，總計約 2,000 日圓）"
+        payment: "支援信用卡、Suica 交通 IC 卡感應支付"
+        advantage: "出站直接跳上車，完全免受戶外低溫與在結冰雪地推拖 6 件大行李箱之苦。"
+      option_b_subway:
+        recommended: false
+        name: "地下鐵南北線轉乘 (Subway)"
+        tag: "全程地下通道 ＆ 狸小路拱廊避風雪"
+        route: "JR 札幌站地下走道 ➔ 地鐵南北線・札幌站 (N06) ➔ 搭 1 站 (2分鐘) ➔ 大通站 (N07) ➔ 走地下街 Pole Town ➔ 狸小路 4/5 丁目電梯出口 ➔ 沿狸小路頂棚拱廊步行至 7 丁目飯店"
+        duration: "總計約 16～20 分鐘"
+        fare_per_person: 210 # 日圓
+        payment: "全線閘門完全支援 Suica 及 Apple Pay 數位西瓜卡"
+        advantage: "全段均有地下連通道或商店街頂棚拱廊遮蔽，完全不淋雪。但 6 件大行李需於大通站找尋電梯升至地面。"
+
+    # 住宿資訊
+    accommodation:
+      hotel_name_en: "Wyndham Garden Sapporo Odori"
+      hotel_name_zh: "札幌大通溫德姆花園酒店"
+      address: "北海道札幌市中央区南2条西7丁目"
+      check_in_time: "15:00（可於 13:30 先行寄存行李）"
+      check_out_time: "12/12 11:00"
+      location_highlights: "坐落於狸小路 7 丁目旁，保留復古木造立面街區與獨立職人店鋪，鬧中取靜且下雪天可透過狸小路拱廊步行遮蔽。"
+      google_map_query: "Wyndham Garden Sapporo Odori 札幌大通溫德姆花園酒店"
+
+    # 本日簡易行程時間表（速覽摘要）
+    quick_schedule:
+      - time: "10:55 - 12:20"
+        event: "抵達機場 ➔ JR 前往札幌"
+        note: "刷 Suica 搭快速機場號直達市區；札幌站出站轉搭計程車或地鐵"
+      - time: "13:30 - 15:00"
+        event: "飯店放行李 ＆ 暖心午餐"
+        note: "大件行李先寄放，狸小路吃湯咖哩（Suage+）或海鮮丼避開人潮"
+      - time: "15:00 - 15:40"
+        event: "辦理入住 ＆ 換穿保暖雪裝"
+        note: "回房梳洗小歇，換穿防滑雪靴與禦寒大衣迎接零下低溫"
+      - time: "15:50 - 16:30"
+        event: "札幌電視塔拍日落暮色"
+        note: "16:00 日落暮色，捕捉大通公園藍調光影與電視塔點燈 (Magic Hour)"
+      - time: "16:30 - 17:30"
+        event: "慕尼黑聖誕市集"
+        note: "大通公園 2 丁目歐風木屋，喝肉桂香料熱紅酒、嚐德國烤香腸"
+      - time: "17:30 - 18:30"
+        event: "大通公園白色燈樹節"
+        note: "漫步 3 至 5 丁目幾何水晶燈海，一路向西順遊走回飯店方向"
+      - time: "18:45 - 20:30"
+        event: "品味北國盛宴晚餐"
+        note: "從精選 8 間名店自選（松尾烤羊肉、螃蟹會席、海鮮居酒屋等）"
+      - time: "20:30 - 22:00"
+        event: "狸小路漫步 ＆ 夜間收尾聖代"
+        note: "走全天候頂棚拱廊採買藥妝，吃 INITIAL 聖代後散步回房休息"
+
+    # 散策時間軸詳細圖文與攝影筆記 (8大節點)
+    itinerary_milestones:
+      - id: "it-01"
+        time: "10:55 - 12:20"
+        tag: "ARRIVAL & TRANSIT"
+        title_en: "Arrival at New Chitose Airport"
+        title_zh: "抵達新千歲機場 ＆ 搭乘 JR 快速機場號"
+        caption: "Fig 1.1 / Snow Touchdown & Rapid Railway"
+        desc: "清晨搭機抵達北國第一步。領取行李後步行至國內線地下1樓 JR 站，刷 Suica 輕鬆搭乘快速機場號（約 38 分鐘）直奔札幌市區。"
+        editorial_note: "出關走往 JR 站時，可在航廈便利商店買瓶熱茶或北海道限定十勝牛奶暖胃。"
+
+      - id: "it-02"
+        time: "13:30 - 15:00"
+        tag: "SETTLING IN"
+        title_en: "Luggage Drop & Cozy Lunch"
+        title_zh: "抵達飯店寄放行李 ＆ 狸小路暖心午餐"
+        caption: "Fig 1.2 / First Warmth in Tanukikoji"
+        desc: "抵達 Wyndham Garden 飯店寄放大件行李箱。步行 3 分鐘至狸小路 5 丁目吃碗熱騰騰的道地湯咖哩（Suage+）或海鮮丼，洗去清晨早起的疲憊。"
+        editorial_note: "下午一點半剛好避開正午排隊尖峰，6 個人較容易安排座位。"
+
+      - id: "it-03"
+        time: "15:00 - 15:40"
+        tag: "HOTEL REST"
+        title_en: "Check-in & Gear Up for Winter"
+        title_zh: "正式辦理入住 ＆ 換上冬日保暖防滑裝備"
+        caption: "Fig 1.3 / Room Rest & Winter Layers"
+        desc: "回到飯店辦理正式 Check-in，將手提隨身物品歸位，稍作休息梳洗，換上厚羊毛大衣、圍巾、手套與防滑雪靴，準備出發欣賞札幌最迷人的黃昏日落。"
+        editorial_note: "入夜後氣溫會降至零下，務必穿著防風且抓地力好的鞋履。"
+
+      - id: "it-04"
+        time: "15:50 - 16:30"
+        tag: "MAGIC HOUR"
+        title_en: "Sapporo TV Tower at Dusk"
+        title_zh: "札幌電視塔 ＆ 藍調夕色暮光 (Magic Hour)"
+        caption: "Fig 1.4 / Iconic Red Steel Against Twilight Snow"
+        local_image: "/images/sapporo-tv-tower.jpg"
+        desc: "12月的札幌下午四點即日落。在大通公園一丁目仰望紅白相間的經典電視塔，捕捉深藍暮色天空（Blue Hour）與雪地琥珀燈光的絕美對比。"
+        editorial_note: "此時是整天光線最溫柔的黃金拍照時刻，冷暖色溫交錯極具雜誌封面感。"
+
+      - id: "it-05"
+        time: "16:30 - 17:30"
+        tag: "FESTIVE SPREAD"
+        title_en: "Munich Christmas Market"
+        title_zh: "慕尼黑聖誕市集 ＆ 香料熱紅酒"
+        caption: "Fig 1.5 / Wooden Stalls & Cinnamon Aromas"
+        desc: "漫步於大通公園二丁目的聖誕市集。排列整齊的歐式木造小屋、熱氣騰騰的香料熱紅酒（Glühwein）、德國烤香腸與手作聖誕飾品，洋溢著濃厚的異國冬日慶典氛圍。"
+        editorial_note: "6 人可以點不同杯的熱紅酒或熱可可與香腸分食，在露天暖爐邊拍照取暖。"
+
+      - id: "it-06"
+        time: "17:30 - 18:30"
+        tag: "ILLUMINATION"
+        title_en: "Sapporo White Illumination"
+        title_zh: "大通公園白色燈樹節 ＆ 水晶燈海漫步"
+        caption: "Fig 1.6 / Luminous Geometric Crystals on White Canvas"
+        desc: "大通公園 3 至 5 丁目化身為幾何水晶的夢幻世界。雪地上鋪滿數十萬顆 LED 幾何光雕裝置，順著步道一路向西慢行，燈光倒映在白雪上璀璨耀眼。"
+        editorial_note: "由東向西漫步，剛好一路順著步道逛回飯店方向，完全不走回頭路。"
+
+      - id: "it-07"
+        time: "18:45 - 20:30"
+        tag: "DINING CULTURE"
+        title_en: "Northern Gastronomy Dinner"
+        title_zh: "品味北國盛宴 ｜ 精選特色料理晚餐"
+        caption: "Fig 1.7 / A Sizzling Table in Snowy Night"
+        desc: "自我們精選的札幌代表性特色美食中擇一享用：從香氣四溢的成吉思汗烤羊肉、頂級螃蟹全席、炭火爐端燒居酒屋到暖心湯咖哩。"
+        editorial_note: "建議出發前事先線上訂位（如松尾烤肉、札幌かに家或炙屋），確保 6 人同桌聚餐舒適。"
+
+      - id: "it-08"
+        time: "20:30 - 22:00"
+        tag: "NIGHT WALK"
+        title_en: "Tanukikoji Stroll & Shime Parfait"
+        title_zh: "狸小路商店街漫步 ＆ 札幌夜間收尾聖代"
+        caption: "Fig 1.8 / Sweet Finale & Covered Arcade Walk"
+        desc: "沿著有全天候遮雨拱廊的狸小路一路漫步。走進隱身於 5 丁目大樓的 INITIAL SAPPORO，以宛如現代藝術品的高層次收尾聖代為第一天畫下完美句點，散步回 7 丁目的飯店。"
+        editorial_note: "狸小路有完整頂棚，零下雪夜也能溫暖逛街，採買藥妝伴手禮後可直接回房放妥。"
+
+  # ----------------------------------------------------------------------------
+  # DAY 02 ～ DAY 06 ｜ 籌備中待確認
+  # ----------------------------------------------------------------------------
+  # ----------------------------------------------------------------------------
+  # DAY 02 ｜ 2026-12-12 (週六)
+  # ----------------------------------------------------------------------------
+  - day: 2
+    date: "2026-12-12"
+    weekday: "Saturday"
+    status: "confirmed"
+    theme_en: "Retro Coastline & Otaru Gas Lamps"
+    theme_zh: "港町藍調 ｜ 運河燈火與百年石造倉庫"
+    quote: "漫步於積雪覆蓋的百年石造倉庫群旁，六十三盞煤氣燈在運河深藍暮色中亮起琥珀微光。小樽的浪漫，是時間凝結的詩篇。"
+
+    # 交通與大行李寄存策略
+    transit:
+      luggage_strategy:
+        recommended: true
+        name: "琴似民宿大行李先行寄存"
+        notice: "JR 琴似站全站大型置物櫃僅有 3 個，無法容納 6 件大行李！10:30 退房後搭乘 2 台計程車將行李送至琴似民宿寄存（車程 12 分鐘，單趟約 1,600 日圓/台）。"
+        route: "Wyndham Garden (狸小路7丁目) ➔ 2台計程車直達 ➔ 琴似民宿放行李 ➔ 步行2分鐘至 JR 琴似站"
+        backup_plan: "若民宿嚴格不可提早放行李：10:30 退房時先寄存在 Wyndham Garden 前台，傍晚從小樽回札幌後再接行李去琴似。"
+      coastal_railway:
+        name: "JR 琴似站 往返 JR 小樽站"
+        ic_card: "全線進出閘門直接嗶 Suica / Apple Pay，單趟 640 日圓"
+        outbound: "JR 琴似站搭快速列車（約 28 分鐘直達 JR 小樽站，窗外即是石狩灣雪海）"
+        return: "JR 小樽站搭快速列車直達「JR 琴似站」（車程約 30 分鐘，免回札幌轉車，出站走 2 分鐘回民宿）"
+
+    # 新住宿地點（連續入住 4 晚）
+    accommodation:
+      hotel_name_en: "Kotoni Homestay Sapporo"
+      hotel_name_zh: "札幌琴似包棟民宿"
+      address: "北海道札幌市西区琴似1条1丁目7"
+      check_in_time: "12/12 15:00 後（早晨 10:30 先行寄存大行李）"
+      check_out_time: "12/16 10:00（連續入住 4 晚，直至旅程結束返台）"
+      location_highlights: "距離 JR 函館本線「琴似站」東口僅步行 2 分鐘！往返小樽快速列車直達免轉車；第 3、4 天前往手稻滑雪場亦可由此站搭 JR 11 分鐘直達手稻站。"
+
+    # 本日簡易行程時間表
+    quick_schedule:
+      - time: "09:30 - 10:30"
+        event: "退房 ＆ 整理大件行李"
+        note: "Wyndham Garden 辦理退房，檢查所有冬季保暖配件"
+      - time: "10:30 - 10:50"
+        event: "計程車至琴似民宿放行李"
+        note: "6 人拆搭 2 台計程車送行李至琴似民宿寄存，步行 2 分鐘至 JR 琴似站"
+      - time: "11:00 - 11:28"
+        event: "JR 快速列車前往小樽"
+        note: "刷 Suica 直達小樽站（車程約 28 分鐘，沿途飽覽石狩灣雪景海岸線）"
+      - time: "11:35 - 12:45"
+        event: "【午餐】cafe BAAL"
+        note: "出小樽站步行 3 分鐘，必嚐人氣厚切牛排丼、漢堡排與自家深焙咖啡"
+      - time: "12:50 - 13:15"
+        event: "【雪景人像】舊手宮線鐵道"
+        note: "厚雪覆蓋的廢棄鐵軌，拍出延伸長景深的日系孤寂底片大片"
+      - time: "13:20 - 14:15"
+        event: "【百年石庫】北一硝子三號館"
+        note: "探訪 1891 年鯡魚石庫、167 盞無電燈天然煤油燈的「北一 Hall」"
+      - time: "14:15 - 14:45"
+        event: "【限定甜點】北菓樓 ＆ 六花亭"
+        note: "必吃北菓樓「夢不思議巨型爆漿泡芙」與六花亭「現烤賞味10分脆笛捲」"
+      - time: "14:50 - 15:45"
+        event: "【運河下午茶】LeTAO 三番庫咖啡"
+        note: "石造倉庫 2 樓品嚐生乳酪蛋糕與現烤蘋果派，1 樓免稅採買經典伴手禮"
+      - time: "16:00 - 17:15"
+        event: "【絕美壓軸】小樽運河煤氣燈點燈"
+        note: "16:00 日落煤氣燈亮起，在淺草橋街園拍攝一生必看的藍調明信片雪景"
+      - time: "17:30 - 19:15"
+        event: "【小樽暖心晚餐】5 大名店現場自選"
+        note: "炸半雞、政壽司、啤酒倉庫、魚真、庄坊番屋依當天胃口與排隊彈性決定"
+      - time: "19:30 - 20:05"
+        event: "散步返回 JR 小樽站搭車"
+        note: "搭乘快速列車直達 JR 琴似站（車程約 30 分鐘，免回札幌轉車）"
+      - time: "20:10"
+        event: "抵達琴似民宿正式入住"
+        note: "出站步行 2 分鐘直達民宿，洗熱水澡放鬆，迎接隔天手稻滑雪挑戰"
+
+    # 詳細散策動線節點 (9大節點)
+    itinerary_milestones:
+      - id: "it2-01"
+        time: "10:30 - 11:28"
+        tag: "TRANSIT & COASTLINE"
+        title_zh: "琴似民宿大行李寄存 ＆ 搭乘 JR 沿海鐵道出發"
+        caption: "Fig 2.1 / Coastal Train Along Ishikari Bay"
+        desc: "早晨退房後搭乘 2 台計程車將 6 件大行李送至琴似民宿寄存。隨即步行 2 分鐘至 JR 琴似站，刷 Suica 搭乘快速列車奔向小樽，沿途窗外開展石狩灣壯闊雪海。"
+        editorial_note: "JR 琴似站大型置物櫃僅有 3 個，將行李直接送民宿是最明智省力的選擇。"
+
+      - id: "it2-02"
+        time: "11:35 - 12:45"
+        tag: "NOON DINING"
+        title_zh: "出站走3分鐘 ｜ cafe BAAL 人氣名物牛排丼午餐"
+        caption: "Fig 2.2 / Sizzling Steak Bowl & Espresso"
+        desc: "抵達 JR 小樽站後，出站步行僅 3 分鐘即可抵達在地隱士名店 cafe BAAL。店內招牌厚切牛排丼鋪滿焦香軟嫩牛肉，淋上特製焦糖蒜香紅酒醬汁，迅速為冬日旅程補充豐沛熱量。"
+        editorial_note: "午餐時段為 11:30～14:30，出站第一站直接用餐剛好避開排隊高峰。"
+
+      - id: "it2-03"
+        time: "12:50 - 13:15"
+        tag: "WINTER PHOTO"
+        title_zh: "舊手宮線廢棄鐵道 ｜ 靜謐冬日雪景漫步"
+        caption: "Fig 2.3 / Abandoned Tracks Under Fresh Powder"
+        desc: "建於 1880 年的北海道最初鐵路遺跡。厚雪覆蓋著平緩的黑色枕木與鐵軌，周邊林立著低矮木造房舍，是午餐後前往商店街必經的經典日系長景深人像拍照地標。"
+        editorial_note: "鐵道兩側雪地較深，穿著防滑雪靴在中間步道慢行拍照效果最好。"
+
+      - id: "it2-04"
+        time: "13:20 - 14:15"
+        tag: "HISTORIC CRAFT"
+        title_zh: "百年鯡魚石庫 ｜ 北一硝子三號館 ＆ 北一 Hall"
+        caption: "Fig 2.4 / 167 Petroleum Lamps Glowing in Wood Warehouse"
+        desc: "走進 1891 年建造的巨大木桁架石造倉庫。深處的「北一 Hall」完全沒有現代電燈，全場全靠 167 盞真正的天然煤油燈照明，在琥珀色搖曳微光與輕柔鋼琴曲中，彷彿踏入 19 世紀油畫。"
+        editorial_note: "此處遠比路口噴氣的蒸汽鐘震撼耐看，點杯北海道熱牛奶在燈火下感受小樽玻璃工業靈魂。"
+
+      - id: "it2-05"
+        time: "14:15 - 14:45"
+        tag: "FRESH SWEETS"
+        title_zh: "限定美味 ｜ 北菓樓夢不思議泡芙 ＆ 六花亭現烤脆捲"
+        caption: "Fig 2.5 / Hokkaido Pure Cream & Crispy Pastry"
+        desc: "小樽總店限定的即食甜品巡禮！北菓樓的「夢不思議巨型大泡芙」酥皮香脆、卡士達鮮奶油爆漿；六花亭則有「賞味期限 10 分鐘現灌酥脆笛捲（サクサクパイ）」，無法帶走只能現場吃！"
+        editorial_note: "兩家店就在隔壁，6 人可以各買幾款招牌分食嘗鮮。"
+
+      - id: "it2-06"
+        time: "14:50 - 15:45"
+        tag: "CANAL CAFE"
+        title_zh: "運河畔石庫 ｜ LeTAO 小樽運河店 三番庫咖啡下午茶"
+        caption: "Fig 2.6 / Double Fromage & Baked Apple Tart"
+        desc: "坐落於小樽運河畔的三番庫石造倉庫。1 樓陳列 LeTAO 經典雙層乳酪蛋糕與各色伴手禮；2 樓為高挑木樑的三番庫咖啡廳，品嚐限定現烤蘋果派與手沖咖啡，享受午後溫暖時光。"
+        editorial_note: "下午茶結束後可直接在 1 樓挑選伴手禮並免稅結帳，不用提著逛街。"
+
+      - id: "it2-07"
+        time: "16:00 - 17:15"
+        tag: "MAGIC HOUR"
+        title_zh: "絕美壓軸 ｜ 小樽運河 63 盞煤氣燈點燈・藍調暮光"
+        caption: "Fig 2.7 / Iconic Gas Lamps Reflecting on Winter Canal"
+        desc: "12 月的小樽約 16:00 準時日落。深藍色的天空（Blue Hour）籠罩運河，63 盞復古煤氣燈亮起暖黃火光，雪景、石造倉庫群與水面倒影交織成一生必看的夢幻明信片雪景。"
+        editorial_note: "淺草橋街園展望台是拍攝經典明信片角度的最佳位置，此時氣溫降至零下，務必戴好手套。"
+
+      - id: "it2-08"
+        time: "17:30 - 19:15"
+        tag: "OTARU FEAST"
+        title_zh: "小樽暖心晚餐 ｜ 5 間名店現場彈性自選"
+        caption: "Fig 2.8 / Golden Fried Chicken or Handcrafted Sushi Feast"
+        desc: "今晚在小樽享用道地大餐！自我們精選的 5 間名店擇一：若鶏時代炸半雞、政壽司名門、運河石造啤酒倉庫、在地魚真居酒屋或消防署古蹟庄坊番屋，洗去冬日寒意。"
+        editorial_note: "吃完熱騰騰的晚餐後散步回小樽車站，為隔天的手稻滑雪儲備滿滿體力。"
+
+      - id: "it2-09"
+        time: "19:30 - 20:15"
+        tag: "CHECK IN"
+        title_zh: "JR 快速直達琴似站 ｜ 步行 2 分鐘入住休息"
+        caption: "Fig 2.9 / Cozy Homestay Sanctuary Near JR Kotoni"
+        desc: "从小樽站搭乘快速列車直達 JR 琴似站（約 30 分鐘，免回札幌轉車）。出站步行 2 分鐘直達琴似民宿，正式 Check-in 領取行李、泡熱水澡，迎接後續滑雪假期！"
+        editorial_note: "琴似站周邊有大型 AEON 超市與便利商店，回房前可順道採買宵夜與水果。"
+
+  # ----------------------------------------------------------------------------
+  # DAY 03 ｜ 2026-12-13 (週日)
+  # ----------------------------------------------------------------------------
+  - day: 3
+    date: "2026-12-13"
+    weekday: "Sunday"
+    status: "confirmed"
+    theme_en: "Olympia Powder & Twilight Night Ski"
+    theme_zh: "冬奧粉雪 ｜ 晨光租具・教練指導與暮光夜滑"
+    quote: "從晨間第一道乾粉雪、滑至薄暮深藍，再點亮夜間雪道的璀璨燈火。這是一整天全神貫注於雪野的極致暢滑之日。"
+
+    # 滑雪場與基地資訊
+    ski_resort:
+      name_en: "Sapporo Teine Ski Resort (Olympia Zone)"
+      name_zh: "札幌手稻滑雪場（奧林匹亞區）"
+      elevation: "標高 1,023m（1972 札幌冬奧比賽場地）"
+      coach_lesson: "已預約專業教練授課（上午 09:30 集合開滑）"
+      rental_shop: "奧林匹亞滑雪中心 3F 租賃部（08:30 開始營業，最晚歸還時間 19:45）"
+
+    # CP值最高交通組合
+    transit:
+      outbound_strategy:
+        method: "JR 電車 ＋ 2 台計程車（搶早開門・比搭公車便宜）"
+        route: "JR 琴似站 (07:44) ➔ JR 手稻站 (07:54，車程 10 分鐘，刷 Suica 290 日圓/人) ➔ 手稻站南口搭 2 台計程車直達奧林匹亞滑雪中心 (08:00-08:20，車程 15 分鐘，2 台車總計約 5,200 日圓，平均約 860 日圓/人)"
+        advantage: "出站免吹冷風等公車，08:20 準時抵達租具中心門口搶頭香，完全不佔用 09:30 教練上課時數。"
+      return_strategy:
+        method: "JR 滑雪專線公車 ＋ JR 電車（夜滑結束穩健下山）"
+        route: "奧林匹亞滑雪中心大廳門口搭乘 JR 北海道巴士 (18:45 或 19:15 班次，車程 16 分鐘，大人均一價 1,000 日圓/人，可刷 Suica) ➔ JR 手稻站 ➔ 搭電車返回 JR 琴似站 (車程 10 分鐘，290 日圓/人)"
+        advantage: "傍晚雪場無排班計程車常駐，搭乘門口發車之專用公車最為準時、溫暖且零叫車風險。"
+
+    # 住宿資訊（連續入住第 2 晚）
+    accommodation:
+      hotel_name_zh: "札幌琴似包棟民宿"
+      address: "北海道札幌市西区琴似1条1丁目7"
+      notes: "JR 琴似站東口步行 2 分鐘直達，滑雪回程下車直接回房洗熱水澡放鬆。"
+
+    # 本日簡易行程時間表
+    quick_schedule:
+      - time: "06:45 - 07:30"
+        event: "晨間甦醒 ＆ 高熱量早餐"
+        note: "民宿吃早餐補充熱量，房內先穿妥貼身排汗發熱衣、雪襪與保暖層"
+      - time: "07:35 - 07:54"
+        event: "【JR 電車】琴似 ➔ 手稻站"
+        note: "步行 2 分鐘進琴似站，搭乘 07:44 電車 10 分鐘直達 JR 手稻站"
+      - time: "08:00 - 08:20"
+        event: "【計程車】手稻站 ➔ 雪場"
+        note: "手稻站南口搭 2 台計程車直達奧林匹亞中心，比公車更便宜且直達"
+      - time: "08:20 - 09:15"
+        event: "搶頭香租借雪具 ＆ 著裝"
+        note: "08:30 準時進場試鞋量板，不排隊、從容著裝，常服鎖寄物櫃"
+      - time: "09:15 - 09:30"
+        event: "暖身 ＆ 與教練會合"
+        note: "全員裝備著妥，戶外動態伸展，09:30 準時與教練相認踏上雪道"
+      - time: "09:30 - 12:00"
+        event: "【教練課】上午滑雪訓練"
+        note: "奧林匹亞平緩寬闊綠線雪道，掌握重心、煞車、鋼邊控制技巧"
+      - time: "12:00 - 13:15"
+        event: "【午餐】景觀餐廳熱食補給"
+        note: "準時 12:00 進餐廳避開人潮，享用濃厚味噌拉麵與現炸豬排咖哩"
+      - time: "13:15 - 16:00"
+        event: "下午滑雪 ＆ 山頂海景巡航"
+        note: "動作熟練後進階長雪道；登上海拔 1,023m 手稻山頂拍石狩灣海景大片"
+      - time: "16:00 - 18:00"
+        event: "【夜滑點燈】暢滑至 18:00"
+        note: "16:00 日落探照燈全面亮起，享受魔幻浪漫的夜間雪道直至 18:00"
+      - time: "18:00 - 18:35"
+        event: "從容歸還雪具 ＆ 換回常服"
+        note: "最晚歸還期限為 19:45，18:00 還板時間極度充裕；換回乾爽常服"
+      - time: "18:45 - 19:40"
+        event: "搭公車 ＋ JR 回到琴似"
+        note: "雪場門口搭 18:45 或 19:15 公車直達手稻站，轉 JR 電車回琴似"
+      - time: "19:50 - 21:30"
+        event: "琴似生活圈自由享用晚餐"
+        note: "晚餐不設限，榮町通炭火燒肉、海鮮居酒屋、拉麵或超市外帶自由決定"
+      - time: "21:30"
+        event: "回民宿泡澡放鬆好眠"
+        note: "步行 2 分鐘回民宿，洗熱水澡、抬腿舒緩肌肉，安心入眠"
+
+    # 詳細散策動線節點
+    itinerary_milestones:
+      - id: "it3-01"
+        time: "07:35 - 08:20"
+        tag: "EARLY TRANSIT"
+        title_zh: "爭分奪秒出發 ｜ JR 電車 ＋ 2 台計程車極速直達雪場"
+        caption: "Fig 3.1 / Early Dawn Transit from Kotoni to Teine"
+        desc: "早晨穿妥排汗發熱底層，自民宿步行 2 分鐘進 JR 琴似站，搭乘 10 分鐘電車至手稻站。出南口無縫搭乘 2 台排班計程車（總車資約 5,200 日圓，比搭公車更划算），於 08:20 準時抵達奧林匹亞大廳。"
+        editorial_note: "避開寒風中排隊等公車的未知數，精準卡位租具中心 08:30 開門第一批進場。"
+
+      - id: "it3-02"
+        time: "08:20 - 09:15"
+        tag: "GEAR UP"
+        title_zh: "搶頭香租借雪具 ｜ 零排隊從容試鞋調整 Binding"
+        caption: "Fig 3.2 / Professional Snowboard Fitting & Lacing Up"
+        desc: "08:30 租具櫃台開門首批進場！6 人從容量測腳掌、試穿雪靴（確認腳跟包覆不晃動）、挑選雪板長度、調整 Binding 固定器角度，領取安全帽與雪鏡，常服鎖入大廳投幣寄物櫃。"
+        editorial_note: "週日早晨自駕散客眾多，提早抵達可省下至少 40 分鐘的排隊耗時。"
+
+      - id: "it3-03"
+        time: "09:15 - 12:00"
+        tag: "COACH SESSION"
+        title_zh: "準時與教練會合 ｜ 上午滑雪基礎訓練與雪道開滑"
+        caption: "Fig 3.3 / Olympia Gentle Slopes & Professional Coaching"
+        desc: "09:15 全員裝備穿戴齊全，於約定點與教練準時會合。做完動態伸展後，在奧林匹亞區平緩寬闊的綠線雪道開滑，跟隨教練建立重心發力與煞車控制的肌肉記憶。"
+        editorial_note: "09:30 準時踏入雪道，一分一秒都不浪費預約好的教練專業授課時數。"
+
+      - id: "it3-04"
+        time: "12:00 - 13:15"
+        tag: "NOON FUEL"
+        title_zh: "12:00 準時熱食補給 ｜ 落地窗雪景味噌拉麵與炸豬排咖哩"
+        caption: "Fig 3.4 / Steaming Miso Ramen Over Panoramic Snow View"
+        desc: "準時 12:00 進餐廳避開正中午尖峰取餐人潮。隔著大片挑高落地窗欣賞漫天粉雪，大口享用熱騰騰的濃厚札幌味噌拉麵、厚切炸豬排咖哩飯與熱玉米濃湯，補充體能水分。"
+        editorial_note: "12:00 準時進場通常能輕鬆找到 6 人相鄰的大景觀桌位。"
+
+      - id: "it3-05"
+        time: "13:15 - 16:00"
+        tag: "AFTERNOON RUN"
+        title_zh: "下午進階巡航 ｜ 挑戰長雪道與標高 1,023m 手稻山頂海景"
+        caption: "Fig 3.5 / Teine Summit Overlooking Ishikari Bay Ocean"
+        desc: "午後動作純熟後，搭乘纜車挑戰長距離巡航雪道。在教練引領下登上海拔 1,023m 的手稻山頂，一邊滑雪、一邊俯瞰整座石狩灣大海與札幌市區，拍下世界級冬奧招牌大片！"
+        editorial_note: "山頂風勢較大，出纜車前務必將面罩與雪鏡拉緊防風。"
+
+      - id: "it3-06"
+        time: "16:00 - 18:00"
+        tag: "TWILIGHT NIGHT SKI"
+        title_zh: "壓軸夜滑點燈 ｜ 璀璨探照燈下的極致浪漫夜滑 (至 18:00)"
+        caption: "Fig 3.6 / Night Slopes Lit Under Deep Twilight Sky"
+        desc: "16:00 小樽與札幌準時日落天黑，奧林匹亞夜間雪道（Night Ski）巨大探照燈全面亮起！夜間雪質更加乾燥細滑，在璀璨夜空下享受完全不同於白天的浪漫夜滑，一路滑滿至 18:00。"
+        editorial_note: "夜間雪溫較低，可多套一層防風面罩保暖。"
+
+      - id: "it3-07"
+        time: "18:00 - 18:35"
+        tag: "GEAR RETURN"
+        title_zh: "從容歸還雪具 ｜ 換回乾爽常服領取隨身物品"
+        caption: "Fig 3.7 / Packing Up & Cozy Dry Warm Clothes"
+        desc: "奧林匹亞租借中心最晚歸還期限為 19:45，18:00 歸還時間極度從容！將雪板雪靴交還櫃台，打開寄物櫃換回保暖常服與便鞋。"
+        editorial_note: "換下流汗的內層衣物，換上乾爽衣服再出門搭車，避免著涼。"
+
+      - id: "it3-08"
+        time: "18:45 - 19:40"
+        tag: "RETURN TRANSIT"
+        title_zh: "門口直達巴士 ＋ JR 電車 ｜ 溫暖無風險返回琴似"
+        caption: "Fig 3.8 / Direct Ski Bus Back to Teine Station"
+        desc: "走出奧林匹亞大廳即是公車站牌，搭乘 18:45 或 19:15 的 JR 滑雪專線巴士直達 JR 手稻站（約 16 分鐘，可刷 Suica）。轉乘 10 分鐘電車順暢回到 JR 琴似站。"
+        editorial_note: "傍晚山上叫計程車極難，搭乘門口固定發車的直達公車最為穩健保險。"
+
+      - id: "it3-09"
+        time: "19:50 - 21:30"
+        tag: "FREE DINING"
+        title_zh: "琴似生活圈自由覓食 ｜ 炭火燒肉・居酒屋或超市外帶"
+        caption: "Fig 3.9 / Sizzling Charcoal Table & Sapporo Classic Beer"
+        desc: "回到熟悉的琴似生活圈，晚餐完全不設限！6 個人可依照當下的飢餓感與疲憊度自由決定：大口吃琴似榮町通炭火燒肉、熱呼呼拉麵、海鮮居酒屋，或在 AEON 超市採買壽司啤酒回民宿。"
+        editorial_note: "滑雪結束步行 2 分鐘即可回到民宿洗熱水澡，徹底放鬆肌肉安心好眠。"
+
+  # ----------------------------------------------------------------------------
+  # DAY 04 ｜ 2026-12-14 (週一)
+  # ----------------------------------------------------------------------------
+  - day: 4
+    date: "2026-12-14"
+    weekday: "Monday"
+    status: "confirmed"
+    theme_en: "Pure Powder Cruise & Night Slope"
+    theme_zh: "暢滑巡航 ｜ 平日雪原包場・自主練習與璀璨夜雪"
+    quote: "沒有課表、沒有哨音，只有鋼邊切開週一乾粉雪的清脆破雪聲，以及與夥伴在璀璨夜雪燈海中追逐滑行的暢快笑聲。"
+
+    # 滑雪場與基地資訊
+    ski_resort:
+      name_en: "Sapporo Teine Ski Resort (Olympia Zone)"
+      name_zh: "札幌手稻滑雪場（奧林匹亞區）"
+      elevation: "標高 1,023m（1972 札幌冬奧比賽場地）"
+      ski_mode: "6人自主暢滑練習日（無教練，無拘無束自主巡航）"
+      rental_shop: "奧林匹亞滑雪中心 3F 租賃部（週一平日免排隊，二次租借15分鐘迅速搞定）"
+
+    # CP值最高交通組合（沿用實測最佳組合）
+    transit:
+      outbound_strategy:
+        method: "JR 電車 ＋ 2 台計程車（早晨搶早包場・比公車便宜）"
+        route: "JR 琴似站 (07:44) ➔ JR 手稻站 (07:54，車程 10 分鐘，刷 Suica 290 日圓/人) ➔ 手稻站南口搭 2 台計程車直達奧林匹亞滑雪中心 (08:00-08:20，車程 15 分鐘，2 台車總計約 5,200 日圓，平均約 860 日圓/人)"
+        advantage: "08:20 抵達雪場大廳，週一平日完全無排隊人潮，從容領取雪具，09:00 第一批搭乘纜車開滑。"
+      return_strategy:
+        method: "JR 滑雪專線公車 ＋ JR 電車（夜滑結束穩健下山）"
+        route: "奧林匹亞滑雪中心大門口搭乘 JR 北海道巴士 (18:45 或 19:15 班次，車程 16 分鐘，大人 1,000 日圓/人，可刷 Suica) ➔ JR 手稻站 ➔ 搭電車返回 JR 琴似站 (車程 10 分鐘，290 日圓/人)"
+        advantage: "換裝完畢走出大廳直接上公車，絕不因山上叫不到計程車而在雪地受凍。"
+
+    # 住宿資訊（連續入住第 3 晚）
+    accommodation:
+      hotel_name_zh: "札幌琴似包棟民宿"
+      address: "北海道札幌市西区琴似1条1丁目7"
+      notes: "JR 琴似站東口步行 2 分鐘直達，滑雪回程下車直接回房洗熱水澡放鬆。"
+
+    # 本日簡易行程時間表
+    quick_schedule:
+      - time: "06:45 - 07:30"
+        event: "晨間甦醒 ＆ 高熱量早餐"
+        note: "民宿吃早餐補充熱量，房內先穿妥貼身排汗發熱衣、雪襪與保暖層"
+      - time: "07:35 - 07:54"
+        event: "【JR 電車】琴似 ➔ 手稻站"
+        note: "步行 2 分鐘進琴似站，搭乘 07:44 電車 10 分鐘直達 JR 手稻站"
+      - time: "08:00 - 08:20"
+        event: "【計程車】手稻站 ➔ 雪場"
+        note: "手稻站南口搭 2 台計程車直達奧林匹亞中心，比公車更便宜且直達"
+      - time: "08:20 - 08:50"
+        event: "極速二次租具 ＆ 著裝"
+        note: "已知鞋碼與板長，週一平日無排隊，15 分鐘極速領取雪具與寄物"
+      - time: "08:50 - 09:00"
+        event: "戶外暖身 ＆ 準時開滑"
+        note: "動態伸展完畢，09:00 首批搭乘纜車登上寬闊雪道自主練習"
+      - time: "09:00 - 12:00"
+        event: "【自主暢滑】雪原包場練習"
+        note: "週一平日雪道空曠無人，複習 S 彎、壓刃與煞車，6 人互拍滑行帥照"
+      - time: "12:00 - 13:15"
+        event: "【午餐】景觀餐廳熱食補給"
+        note: "準時 12:00 進餐廳圍坐大桌，吃熱騰騰的札幌味噌拉麵與炸豬排咖哩"
+      - time: "13:15 - 16:00"
+        event: "午後進階長雪道巡航"
+        note: "動作熟練後搭乘纜車挑戰更長綠線或初級紅線，盡情享受北海道粉雪"
+      - time: "16:00 - 18:00"
+        event: "【夜滑點燈】暢滑至 18:00"
+        note: "16:00 日落探照燈全面亮起，在夢幻夜雪燈海中衝刺至 18:00 完美收尾"
+      - time: "18:00 - 18:35"
+        event: "從容歸還雪具 ＆ 換回常服"
+        note: "最晚歸還期限為 19:45，18:00 還板時間極度充裕；換回乾爽常服"
+      - time: "18:45 - 19:40"
+        event: "搭公車 ＋ JR 回到琴似"
+        note: "雪場門口搭 18:45 或 19:15 公車直達手稻站，轉 JR 電車回琴似"
+      - time: "19:50 - 21:30"
+        event: "琴似生活圈自由享用晚餐"
+        note: "滑雪慶功宴自由不設限，榮町通炭火燒肉、居酒屋、熱火鍋或超市熟食"
+      - time: "21:30"
+        event: "回民宿泡澡放鬆好眠"
+        note: "步行 2 分鐘回民宿，洗熱水澡、抬腿舒緩肌肉，安心入眠"
+
+    # 詳細散策動線節點
+    itinerary_milestones:
+      - id: "it4-01"
+        time: "07:35 - 08:20"
+        tag: "MONDAY TRANSIT"
+        title_zh: "清晨再次出發 ｜ JR 電車 ＋ 2 台計程車直達雪場"
+        caption: "Fig 4.1 / Monday Dawn Rush to Teine Slopes"
+        desc: "早晨自民宿步行 2 分鐘至 JR 琴似站，搭乘 07:44 電車 10 分鐘抵達手稻站。出站直接搭乘 2 台排班計程車（總車資約 5,200 日圓），於 08:20 準時抵達奧林匹亞大廳門口。"
+        editorial_note: "延續 Day 3 的高效率交通模式，早起上山享受週一雪場空無一人的包場優勢。"
+
+      - id: "it4-02"
+        time: "08:20 - 08:50"
+        tag: "RAPID RENTAL"
+        title_zh: "極速二次租具 ｜ 熟門熟路 15 分鐘輕鬆取板"
+        caption: "Fig 4.2 / Quick Monday Morning Gear Pickup"
+        desc: "經過前一天的租借，6 人皆已熟記各自的鞋碼、板長與 Binding 角度。加上週一平日完全沒有週末的排隊人潮，填單取裝備 15 分鐘內迅速搞定，常服鎖妥寄物櫃。"
+        editorial_note: "免除反覆試穿調整的耗時，效率比週日提升一倍以上。"
+
+      - id: "it4-03"
+        time: "08:50 - 12:00"
+        tag: "FREE CRUISE"
+        title_zh: "晨光雪道包場 ｜ 6 人自主練習・連續 S 彎與互拍帥照"
+        caption: "Fig 4.3 / Wide Open Monday Slopes & Powder Spray"
+        desc: "09:00 準時搭上第一批纜車！沒有教練哨音與固定課表，6 人完全按自己的節奏在寬闊奧林匹亞綠線自主暢滑。複習落葉飄、練習左右連續轉彎，並用手機或運動相機互相跟拍滑行英姿。"
+        editorial_note: "平日纜車完全不用排隊，滑行趟數與練習效率大幅提升。"
+
+      - id: "it4-04"
+        time: "12:00 - 13:15"
+        tag: "NOON FUEL"
+        title_zh: "12:00 準時午餐補給 ｜ 落地窗雪景味噌拉麵與炸豬排咖哩"
+        caption: "Fig 4.4 / Cozy Hot Lunch in Teine Panoramic Restaurant"
+        desc: "準時 12:00 進餐廳避開正午人潮，圍坐寬敞大景觀桌，大口享用熱騰騰的濃厚札幌味噌拉麵、現炸黃金豬排咖哩飯與熱玉米濃湯，補充水分與熱量。"
+        editorial_note: "平日餐廳座位充裕，6 人可悠閒坐在一起聊早上的滑行趣事。"
+
+      - id: "it4-05"
+        time: "13:15 - 16:00"
+        tag: "AFTERNOON RUN"
+        title_zh: "午後進階巡航 ｜ 挑戰長雪道與石狩灣雪海絕景"
+        caption: "Fig 4.5 / Cruising Down Long Trails with Ocean Backdrop"
+        desc: "下午動作更純熟自信，6 人一起搭乘纜車進階挑戰長距離巡航雪道。在廣闊無垠的林道間暢快滑降，迎風遠眺石狩灣蔚藍大海與札幌市景。"
+        editorial_note: "午後體能開始消耗，記得定時停在雪道邊緣喝水休息、調整呼吸。"
+
+      - id: "it4-06"
+        time: "16:00 - 18:00"
+        tag: "FINAL NIGHT SKI"
+        title_zh: "暮光夜滑最後衝刺 ｜ 璀璨探照燈下的完美收尾 (至 18:00)"
+        caption: "Fig 4.6 / Final Night Runs Under Golden Floodlights"
+        desc: "16:00 日落暮光降臨，巨大的夜滑探照燈再次全面亮起！夜間雪道在燈光下晶瑩剔透，6 人享受最後兩小時的暢快夜滑，為連續兩天的手稻滑雪挑戰畫下最熱血圓滿的句點！"
+        editorial_note: "在雪道頂端與 6 人裝備合影，留下整趟旅行最難忘的運動記憶。"
+
+      - id: "it4-07"
+        time: "18:00 - 18:35"
+        tag: "GEAR RETURN"
+        title_zh: "從容歸還雪具 ｜ 換回乾爽常服領取隨身物品"
+        caption: "Fig 4.7 / Final Board Return & Warm Winter Layers"
+        desc: "奧林匹亞租借中心最晚 19:45 前歸還，18:00 還板時間極為寬裕。將雪板與雪靴完整交回櫃台，打開寄物櫃換下流汗內層，套上乾爽常服與保暖便鞋。"
+        editorial_note: "核對所有租借配件確認無遺漏，退回單據。"
+
+      - id: "it4-08"
+        time: "18:45 - 19:40"
+        tag: "RETURN TRANSIT"
+        title_zh: "門口直達巴士 ＋ JR 電車 ｜ 溫暖無風險返回琴似"
+        caption: "Fig 4.8 / Safe & Cozy Bus Ride Back to Teine Station"
+        desc: "走出奧林匹亞大廳即是公車站牌，搭乘 18:45 或 19:15 的 JR 滑雪專線巴士直達 JR 手稻站（約 16 分鐘，可刷 Suica）。轉乘 10 分鐘電車順暢回到 JR 琴似站。"
+        editorial_note: "回程時間固定班次準時，不用在山上挨凍叫計程車。"
+
+      - id: "it4-09"
+        time: "19:50 - 21:30"
+        tag: "CELEBRATION FEAST"
+        title_zh: "琴似生活圈自由慶功 ｜ 炭火燒肉・居酒屋或超市大餐"
+        caption: "Fig 4.9 / Two-Day Ski Celebration Dinner in Kotoni"
+        desc: "連滑兩天順利結業！回到熟悉的琴似生活圈，今晚慶功宴自由不設限：榮町通炭火燒肉犒賞大腿肌、日式火鍋暖身、海鮮居酒屋乾杯，或在 AEON 超市挑選熟食壽司回民宿放鬆。"
+        editorial_note: "回民宿洗個熱水澡、抬腿舒緩肌肉，安心進入深度睡眠！"
+
+  # ----------------------------------------------------------------------------
+  # DAY 05 ｜ 2026-12-15 (週二)
+  # ----------------------------------------------------------------------------
+  - day: 5
+    date: "2026-12-15"
+    weekday: "Tuesday"
+    status: "confirmed"
+    theme_en: "Peak Powder & The Grand Finale"
+    theme_zh: "雪野終章 ｜ 熟練暢滑・市區大採買與最後之夜盛宴"
+    quote: "三天的粉雪已銘刻進肌肉與回憶。當暮色籠罩手稻山，我們卸下雪鏡奔向繁華燈火——以滿載的戰利品與熱氣蒸騰的北國盛宴，慶祝最後一夜的璀璨終章。"
+
+    # 滑雪場與基地資訊
+    ski_resort:
+      name_en: "Sapporo Teine Ski Resort (Olympia Zone)"
+      name_zh: "札幌手稻滑雪場（奧林匹亞區）"
+      elevation: "標高 1,023m（1972 札幌冬奧比賽場地）"
+      ski_mode: "滑雪第三日・熟練巡航（16:00 準時還板收工，保留體力與時間享受最後一夜）"
+      rental_shop: "奧林匹亞滑雪中心 3F 租賃部（直接調用前兩天紀錄，10 分鐘極速取板）"
+
+    # 交通組合（上午滑雪 ＋ 傍晚 5 分鐘直奔札幌站商圈）
+    transit:
+      ski_outbound:
+        method: "JR 電車 ＋ 2 台計程車（早晨搶早包場・比公車便宜）"
+        route: "JR 琴似站 (07:44) ➔ JR 手稻站 (07:54，車程 10 分鐘，刷 Suica 290 日圓/人) ➔ 手稻站南口搭 2 台計程車直達奧林匹亞滑雪中心 (08:00-08:20，車程 15 分鐘，2 台車總計約 5,200 日圓，平均約 860 日圓/人)"
+        advantage: "08:20 準時抵達，第三天租具極速搞定，08:50 首批纜車開滑。"
+      ski_return:
+        method: "JR 滑雪專線公車 (16:30 班次) ＋ JR 電車"
+        route: "奧林匹亞滑雪中心大門口搭乘 JR 北海道巴士 (16:30 班次，車程 16 分鐘，大人 1,000 日圓/人) ➔ JR 手稻站 ➔ 搭電車返回 JR 琴似站 (17:10 抵達民宿)"
+        advantage: "16:00 準時還板換裝，16:30 專用公車門口直達手稻站，17:10 即回到民宿洗澡，時間完全不浪費。"
+      city_shopping:
+        method: "JR 琴似站 往返 JR 札幌站"
+        route: "JR 琴似站 ➔ JR 札幌站（僅 1 站、車程 5 分鐘，班次密集如捷運，刷 Suica 290 日圓）"
+        advantage: "洗完澡換裝後 5 分鐘瞬間直達札幌最繁華核心商圈，全程在地下街與連通商場溫暖逛街。"
+
+    # 住宿資訊（連續入住第 4 晚・最後一夜）
+    accommodation:
+      hotel_name_zh: "札幌琴似包棟民宿"
+      address: "北海道札幌市西区琴似1条1丁目7"
+      notes: "最後一夜住宿，晚間大採買完畢後搭車 5 分鐘回房整理行李、戰利品裝箱封妥。"
+
+    # 本日簡易行程時間表
+    quick_schedule:
+      - time: "06:45 - 07:30"
+        event: "晨間甦醒 ＆ 高熱量早餐"
+        note: "民宿吃早餐補充熱量，房內先穿妥貼身排汗發熱衣、雪襪與保暖層"
+      - time: "07:35 - 07:54"
+        event: "【JR 電車】琴似 ➔ 手稻站"
+        note: "步行 2 分鐘進琴似站，搭乘 07:44 電車 10 分鐘直達 JR 手稻站"
+      - time: "08:00 - 08:20"
+        event: "【計程車】手稻站 ➔ 雪場"
+        note: "手稻站南口搭 2 台計程車直達奧林匹亞中心，比公車更便宜且直達"
+      - time: "08:20 - 08:45"
+        event: "極速三次租具 ＆ 著裝"
+        note: "直接調出前兩天紀錄，熟門熟路 10 分鐘迅速領板取鞋與寄物"
+      - time: "08:50 - 12:00"
+        event: "【晨光暢滑】動作純熟包場"
+        note: "連續 S 彎、長距離壓刃巡航，6 人在平緩綠線盡情破雪與互拍帥照"
+      - time: "12:00 - 13:15"
+        event: "【午餐】景觀餐廳熱食補給"
+        note: "準時 12:00 進餐廳圍坐大桌，吃熱騰騰的札幌味噌拉麵與炸豬排咖哩"
+      - time: "13:15 - 16:00"
+        event: "午後最終衝刺 ＆ 雪道大合影"
+        note: "最後 2.5 小時暢快滑雪，在山頂雪原留下 6 人全員雪板帥氣大合照"
+      - time: "16:00 - 16:25"
+        event: "【準時收工】歸還雪具 ＆ 換裝"
+        note: "16:00 日落前準時還裝備，換回輕便乾爽常服與便鞋，一身輕鬆！"
+      - time: "16:30 - 17:10"
+        event: "搭公車 ＋ JR 回到琴似民宿"
+        note: "雪場門口搭 16:30 巴士直達手稻站，轉 JR 10 分鐘回到琴似民宿"
+      - time: "17:10 - 17:45"
+        event: "民宿熱水澡 ＆ 換上逛街便服"
+        note: "洗舒服熱水澡、吹乾頭髮，換上時髦俐落冬裝準備出發逛街"
+      - time: "17:50 - 17:55"
+        event: "【JR 5分鐘直達】琴似 ➔ 札幌站"
+        note: "出民宿搭 JR 電車僅 1 站、5 分鐘瞬間直達繁華 JR 札幌車站商圈"
+      - time: "18:00 - 20:00"
+        event: "【免稅大採買】札幌車站商圈"
+        note: "大丸百貨 B1 搶買生ノースマン、Bic Camera 買電器藥妝（享10%免稅+7%折扣）"
+      - time: "20:00 - 22:00"
+        event: "【慶功大餐】最後之夜北國盛宴"
+        note: "盛大慶祝三天滑雪結業！享受螃蟹全席、白老牛燒肉或海鮮居酒屋乾杯"
+      - time: "22:15 - 22:20"
+        event: "搭 JR 電車 5 分鐘回琴似民宿"
+        note: "提著滿載戰利品 5 分鐘電車直達琴似，出站 2 分鐘進房"
+      - time: "22:30 - 23:30"
+        event: "打包行李 ＆ 戰利品封箱好眠"
+        note: "免稅商品與行李打包封妥，安心入睡，準備隔天悠閒退房前往機場"
+
+    # 詳細散策動線節點
+    itinerary_milestones:
+      - id: "it5-01"
+        time: "07:35 - 08:20"
+        tag: "TUESDAY TRANSIT"
+        title_zh: "第三天熟練出發 ｜ JR 電車 ＋ 2 台計程車直達雪場"
+        caption: "Fig 5.1 / Tuesday Morning Smooth Transit to Teine"
+        desc: "第三天早晨駕輕就熟，自民宿步行 2 分鐘至 JR 琴似站，搭乘 07:44 電車 10 分鐘至手稻站，南口搭乘 2 台計程車於 08:20 準時抵達奧林匹亞大廳門口。"
+        editorial_note: "已建立固定高效率交通習慣，早晨出門順暢無任何遲疑。"
+
+      - id: "it5-02"
+        time: "08:20 - 08:45"
+        tag: "LIGHTNING RENTAL"
+        title_zh: "閃電三次取板 ｜ 報紀錄 10 分鐘領取全套裝備"
+        caption: "Fig 5.2 / 10-Minute Lightning Fast Gear Pickup"
+        desc: "租具櫃台一開門，直接調用前兩天電腦租借紀錄，10 分鐘內迅速套上雪靴、領取雪板與安全帽，常服鎖入寄物櫃，08:50 首批搭乘纜車開滑。"
+        editorial_note: "已完全熟悉固定器角度與鞋況，取裝備如同自己家般輕鬆自然。"
+
+      - id: "it5-03"
+        time: "08:50 - 12:00"
+        tag: "PEAK RUN"
+        title_zh: "晨光巔峰暢滑 ｜ 滑技最純熟・連續壓刃轉彎與跟拍"
+        caption: "Fig 5.3 / Confident S-Turns & Edge Carving in Morning Sun"
+        desc: "經過兩天扎實訓練，大夥滑雪動作已極度純熟自信！在平緩綠線雪道盡情壓刃破雪、練習連續 S 彎，互拍滑行帥照，享受滑雪帶來的純粹自由感。"
+        editorial_note: "平日上午雪道空曠無人，滑行節奏無拘無束。"
+
+      - id: "it5-04"
+        time: "12:00 - 13:15"
+        tag: "NOON FUEL"
+        title_zh: "12:00 準時午餐補給 ｜ 落地窗雪景味噌拉麵與炸豬排咖哩"
+        caption: "Fig 5.4 / Delicious Hot Lunch Overlooking Winter Slopes"
+        desc: "準時 12:00 進餐廳避開人潮，圍坐寬敞大景觀桌，大口享用熱騰騰的濃厚札幌味噌拉麵、現炸黃金豬排咖哩飯與熱玉米濃湯，補充水分與熱量。"
+        editorial_note: "在餐廳落地窗前舉杯慶祝三天的滑雪挑戰順利過半。"
+
+      - id: "it5-05"
+        time: "13:15 - 16:00"
+        tag: "FINAL RUNS"
+        title_zh: "午後最終衝刺 ｜ 手稻山頂雪道大巡航 ＆ 6 人大合照"
+        caption: "Fig 5.5 / Group Celebration on Teine Mountain Summit"
+        desc: "把握最後 2.5 小時在手稻山的雪道時光，搭乘纜車在廣闊雪原間暢快巡航。全員在山頂絕景與雪板前留下最帥氣的 6 人大合照，為三天滑雪挑戰畫下熱血句點！"
+        editorial_note: "在雪原留下專屬的大合影，記錄連續三天的滑雪成就。"
+
+      - id: "it5-06"
+        time: "16:00 - 16:25"
+        tag: "FINAL RETURN"
+        title_zh: "準時 16:00 還板收工 ｜ 換回乾爽常服領取隨身物品"
+        caption: "Fig 5.6 / Smooth Gear Return & Packing Up by 16:00"
+        desc: "16:00 日落前準時歸還雪具、領回常服換裝。告別連用三天的雪板雪靴，換上乾爽保暖便服與休閒鞋，一身輕鬆地準備迎接最後一夜！"
+        editorial_note: "在 16:25 前換妥衣服，順暢銜接 16:30 發車的回程巴士。"
+
+      - id: "it5-07"
+        time: "16:30 - 17:45"
+        tag: "HOME TRANSIT"
+        title_zh: "巴士直達 ＋ 民宿熱水澡 ｜ 快速梳洗換上時髦冬裝"
+        caption: "Fig 5.7 / Refreshing Hot Shower & Cozy Winter Outfit"
+        desc: "雪場門口搭乘 16:30 巴士直達手稻站，轉乘 JR 電車於 17:10 回到琴似民宿。洗個舒服的熱水澡洗去三天運動疲勞，吹乾頭髮，換上精緻時髦的逛街便服。"
+        editorial_note: "琴似包棟民宿讓 6 人可以分頭快速梳洗換裝，節省大量等待時間。"
+
+      - id: "it5-08"
+        time: "17:50 - 20:00"
+        tag: "CITY SHOPPING"
+        title_zh: "JR 電車 5 分鐘直達 ｜ 札幌車站商圈・免稅最後大採買"
+        caption: "Fig 5.8 / Sapporo Station Illuminated Evening & Duty-Free Bags"
+        desc: "走出民宿進琴似站，搭 JR 電車僅 1 站、5 分鐘瞬間直達 JR 札幌車站商圈！大丸百貨 B1 搶買名物生ノース曼、Bic Camera 5 層樓免稅採買日本電器與藥妝（享10%免稅+7%折扣）。"
+        editorial_note: "車站周邊商場地下街全天候避雪連通，零下夜晚全程在室內溫暖血拚。"
+
+      - id: "it5-09"
+        time: "20:00 - 22:00"
+        tag: "GRAND FINALE"
+        title_zh: "最後一夜盛大慶功宴 ｜ 螃蟹盛宴・白老牛燒肉或海鮮乾杯"
+        caption: "Fig 5.9 / Lavish Hokkaido Feast & Toast to Safe Journeys"
+        desc: "慶祝三天滑雪挑戰圓滿結業！6 人圍坐大桌享用北國最豐盛的奢華大餐：熱氣蒸騰的帝王蟹/松葉蟹鍋、頂級炭火和牛燒肉或產地直送海鮮居酒屋，大口暢飲生啤酒、為北海道之行乾杯！"
+        editorial_note: "餐後搭 JR 電車 5 分鐘順暢回到琴似民宿，整理打包戰利品行李封箱好眠。"
+
+  # ----------------------------------------------------------------------------
+  # DAY 06 ｜ 2026-12-16 (週三)
+  # ----------------------------------------------------------------------------
+  - day: 6
+    date: "2026-12-16"
+    weekday: "Wednesday"
+    status: "confirmed"
+    theme_en: "Echoes of Snow & Homeward Flight"
+    theme_zh: "雪國餘韻 ｜ 琴似直達機場・甜點巡禮與平安歸途"
+    quote: "推著沉甸甸的戰利品與滿腔美好回憶，我們在電車窗外的白雪中告別北國。這座冬日之城，將永遠在記憶深處亮起微光。"
+
+    # 航班資訊 (FLIGHT INFORMATION)
+    flight:
+      airline: "台灣虎航 (Tigerair Taiwan)"
+      flight_number: "IT 235"
+      route: "新千歲機場 (CTS) ➔ 台北桃園國際機場 (TPE)"
+      departure_time: "11:55 (CTS)"
+      arrival_time: "15:35 (TPE)"
+      check_in_counter: "新千歲機場國際線航廈 3F（09:25 開櫃，11:10 嚴格關櫃）"
+
+    # 返程交通策略與三個 JR 班次
+    transit:
+      fare: "單程 1,400 日圓 / 人（進出站直接刷 Suica / Apple Pay 即可）"
+      advantage_summary: "琴似站出門 2 分鐘進站，直達車直達機場 B1F 免轉車、免搬行李換月台；亦可選早班或快速車。"
+      verification_sources:
+        - name: "JR北海道 官方時刻乘換檢索"
+          url: "https://jrhokkaidonorikae.com/"
+        - name: "Jorudan 乘換案內"
+          url: "https://www.jorudan.co.jp/norikae/"
+        - name: "NAVITIME 琴似站平日時刻表"
+          url: "https://www.navitime.co.jp/diagram/depArrTimeList?node=00003058&line=00000132&updown=0"
+      train_options:
+        - priority: "【前一班】提早直達車"
+          dep_kotoni: "08:06"
+          arr_airport: "08:59"
+          duration: "53 分鐘"
+          train_type: "JR 函館本線・千歲線直通 普通（新千歲空港行）"
+          transfer: "直達免轉車（0 次）"
+          status_note: "09:00 前抵達機場，比 09:25 開櫃提早 25 分鐘，極度從容安全，適合想提早逛商場者。"
+        - priority: "【推薦班次】黃金直達車（首選）"
+          dep_kotoni: "08:22"
+          arr_airport: "09:13"
+          duration: "51 分鐘"
+          train_type: "JR 函館本線・千歲線直通 普通（新千歲空港行）"
+          transfer: "直達免轉車（0 次）"
+          status_note: "最完美班次！搭電梯直上 3F 國際線大廳剛好 09:20，09:25 開櫃時排第一組辦理報到託運。"
+        - priority: "【後一班】札幌轉乘快速車"
+          dep_kotoni: "08:30"
+          arr_airport: "09:22"
+          duration: "52 分鐘"
+          train_type: "琴似08:30發 ➔ 08:38到札幌 ➔ 轉乘08:43發 快速機場38號 ➔ 09:22抵機場"
+          transfer: "需在札幌車站換月台轉乘（1 次）"
+          status_note: "抵達時間剛好是開櫃的 09:22，但 6 人推大行李需在札幌站換月台，建議作為備用方案。"
+
+    # 退房住宿（琴似包棟民宿）
+    accommodation:
+      hotel_name_zh: "札幌琴似包棟民宿"
+      address: "北海道札幌市西区琴似1条1丁目7"
+      notes: "早晨 08:00～08:15 辦理退房，鑰匙依房東指示歸位，出門步行 2 分鐘直達 JR 琴似站東口。"
+
+    # 本日簡易行程時間表
+    quick_schedule:
+      - time: "07:15 - 08:00"
+        event: "晨間甦醒 ＆ 最後打包"
+        note: "清點護照、日幣與隨身行李，確認無物品遺漏於民宿"
+      - time: "08:00 - 08:15"
+        event: "民宿正式退房 ➔ 步行至琴似站"
+        note: "鑰匙歸位完成退房，推行李步行 2 分鐘直達 JR 琴似站東口"
+      - time: "08:22 - 09:13"
+        event: "【直達電車】琴似 ➔ 新千歲機場"
+        note: "搭乘 08:22 直達車（車程 51 分鐘，免轉車一坐到底直達機場 B1F）"
+      - time: "09:15 - 09:50"
+        event: "【虎航報到】開櫃首批託運"
+        note: "國際線 3F 虎航 IT235 櫃台（09:25 開櫃），首批託運 6 件行李領登機證"
+      - time: "09:50 - 10:45"
+        event: "【機場商場】最後甜點與伴手禮"
+        note: "國內線 2F-3F 夢幻甜點商場：必吃 Kinotoya 起司塔/極上霜淇淋、Royce 巧克力"
+      - time: "10:45 - 11:15"
+        event: "出境安檢 ＆ 證照查驗"
+        note: "通過安檢與自動通關，進入管制區免稅店準備登機"
+      - time: "11:25 - 11:55"
+        event: "【登機起飛】告別雪國北海道"
+        note: "11:25 開始登機，11:55 台灣虎航 IT 235 準時起飛返台"
+      - time: "15:35"
+        event: "【抵達台灣】降落桃園機場"
+        note: "班機平安降落台北桃園國際機場 (TPE)，滿載六天五夜美好回憶回家！"
+
+    # 詳細散策動線節點
+    itinerary_milestones:
+      - id: "it6-01"
+        time: "08:00 - 08:15"
+        tag: "CHECK OUT"
+        title_zh: "琴似包棟民宿退房 ｜ 步行 2 分鐘抵達 JR 琴似站東口"
+        caption: "Fig 6.1 / Farewell Kotoni Sanctuary & Smooth 2-Min Walk"
+        desc: "清點護照、電子登機證與隨身貴重物品，將鑰匙依房東指示歸位完成退房。6 人推著大行李箱走出門，僅需 2 分鐘平緩人行道即直達 JR 琴似站東口，徹底展現琴似民宿的交通神優勢。"
+        editorial_note: "早晨琴似站人潮平順，刷 Suica 感應進站搭乘電梯至月台。"
+
+      - id: "it6-02"
+        time: "08:22 - 09:13"
+        tag: "AIRPORT TRAIN"
+        title_zh: "神級直達列車 ｜ 琴似站直通新千歲機場（免搬行李轉車）"
+        caption: "Fig 6.2 / Direct Airport Train from Kotoni to CTS Station"
+        desc: "搭乘 08:22 琴似站發車之直達車（車資 1,400 日圓，車程 51 分鐘）。全車一路開往新千歲機場，6 個人推著 6 件大行李一屁股坐到底，完全免去在繁忙札幌車站大換月台的勞碌。"
+        editorial_note: "備有 08:06（提早直達車）與 08:30（札幌轉乘快速車）兩班備用班次可彈性調度。"
+
+      - id: "it6-03"
+        time: "09:15 - 09:50"
+        tag: "FLIGHT CHECK IN"
+        title_zh: "搶頭香報到託運 ｜ 國際線 3F 虎航 IT 235 開櫃首批辦理"
+        caption: "Fig 6.3 / Tigerair IT 235 Counter Opening at 09:25"
+        desc: "電車於 09:13 準時抵達機場 B1F，搭電梯直上 3F 國際線出境大廳剛好 09:20。09:25 虎航櫃台一拉開紅龍，6 人排在第一組迅速完成報到、秤重託運 6 件大行李並領妥登機證，一身輕鬆！"
+        editorial_note: "第一批託運完畢可省下 30 分鐘以上的排隊耗時，騰出充裕時間逛街。"
+
+      - id: "it6-04"
+        time: "09:50 - 10:45"
+        tag: "AIRPORT SWEETS"
+        title_zh: "全日最強機場商場 ｜ 國內線 2F-3F 夢幻甜點巡禮與最後補貨"
+        caption: "Fig 6.4 / Kinotoya Legendary Cheese Tart & Soft Serve"
+        desc: "行李託運後步行至連通的國內線商場。朝聖全日本機場票選第一名 Kinotoya「極上牛乳霜淇淋」與剛出爐現烤「半熟起司塔」，參觀 Royce' 巧克力生產線，把握最後機會採買免稅伴手禮。"
+        editorial_note: "國內線與國際線內部完全連通，步行約 3～4 分鐘即可往返。"
+
+      - id: "it6-05"
+        time: "10:45 - 15:35"
+        tag: "SAFE FLIGHT"
+        title_zh: "出境安檢 ＆ 11:55 準時起飛 ｜ 平安返抵台北桃園機場 (TPE)"
+        caption: "Fig 6.5 / Tigerair IT 235 Climbing into Snow Skies Back to Taipei"
+        desc: "10:45 順暢通過安全檢查與證照查驗進入管制區。11:25 開始登機，11:55 台灣虎航 IT 235 準時起飛，於 15:35 平安降落台北桃園國際機場，六天五夜北海道小樽札幌與手稻滑雪專刊圓滿落幕！"
+        editorial_note: "機上可俯瞰白雪皚皚的北海道大地，帶著飽滿的回憶返抵溫暖的家。"
+
+# ==============================================================================
+# 美饌與伴手禮名店清單 (GOURMET & SOUVENIR DIRECTORY)
+# 含使用者指定之 6 間名店 + Day 1 精選 8 間名店（共 14 間）
+# ==============================================================================
+gourmet_and_souvenirs:
+  # ----------------------------------------------------------------------------
+  # 【小樽地區】OTARU
+  # ----------------------------------------------------------------------------
+  - id: "gourmet-01"
+    name: "LeTAO 小樽運河店 三番庫咖啡"
+    name_jp: "ルタオ小樽運河店 三番庫カフェ"
+    source: "user_provided_url_1"
+    region: "小樽 (Otaru)"
+    category_type: "sweets"
+    category_label: "點心店"
+    sub_category: "伴手禮店"
+    address: "北海道小樽市色内1丁目4-15"
+    distance: "小樽運河散策道步行約 2 分鐘（中央橋與淺草橋之間）"
+    hours: "10:00 ～ 18:00（咖啡廳 L.O. 17:30）"
+    booking_policy: "僅現場候位（咖啡廳不接受事先訂位）"
+    highlight: "由歷史悠久的小樽「三番庫」石造倉庫改建。1樓為 LeTAO 伴手禮專區（雙層乳酪蛋糕、夾心餅乾）；2樓為高挑木樑的三番庫咖啡廳，品嚐現烤蘋果派與手沖咖啡。"
+    group_tip_for_6: "小樽漫步的極佳歇腳處！2樓咖啡廳挑高空間舒適，6人點不同的甜點起司盤分食，採買伴手禮還可直接在 1 樓免稅結帳。"
+    google_maps_url: "https://maps.app.goo.gl/BhAPC6VzK3UMhprg7"
+    coordinates: { lat: 43.200271, lng: 141.000477 }
+
+  - id: "gourmet-02"
+    name: "cafe BAAL (小樽隱士咖啡館)"
+    name_jp: "cafe BAAL（カフェ バール）"
+    source: "user_provided_url_2"
+    region: "小樽 (Otaru)"
+    category_type: "sweets"
+    category_label: "點心店"
+    sub_category: "咖啡廳"
+    address: "北海道小樽市稲穂3丁目16-13"
+    distance: "JR 小樽站步行約 5～7 分鐘（靜謐住宅巷弄內）"
+    hours: "11:30 ～ 18:00（不定休，依官方公告為準）"
+    booking_policy: "現場入座（不設大型預約）"
+    highlight: "遠離觀光喧囂的小樽隱士感文青咖啡店，木質調與洗鍊混凝土交織，手作巴斯克乳酪蛋糕、法式千層與自家深焙手沖咖啡令人驚艷。"
+    group_tip_for_6: "店內座席較精簡寧靜，6 人同行建議放低交談音量、分成 2 桌小憩，是沉澱心靈的優質咖啡館。"
+    google_maps_url: "https://maps.app.goo.gl/M9bmioHCYfJSxVHF6"
+    coordinates: { lat: 43.1992879, lng: 140.9942328 }
+
+  # ----------------------------------------------------------------------------
+  # 【札幌車站周邊】SAPPORO STATION AREA
+  # ----------------------------------------------------------------------------
+  - id: "gourmet-03"
+    name: "生ノースマン 大丸札幌店 (千秋庵)"
+    name_jp: "ノースマン 大丸札幌店（千秋庵 生ノースマン）"
+    source: "user_provided_url_3"
+    region: "札幌・車站周邊"
+    category_type: "souvenir"
+    category_label: "伴手禮店"
+    sub_category: "點心店"
+    address: "北海道札幌市中央区北5条西4丁目7 大丸札幌店 B1F"
+    distance: "JR 札幌站地下街直通（大丸百貨 B1 食品街）"
+    hours: "10:00 ～ 20:00（每日限量售完為止）"
+    booking_policy: "不可預約（僅現場排隊購買）"
+    highlight: "北海道百年老舖「千秋庵」爆紅全日本的傳奇點心！將傳統紅豆酥派結合滿溢的北海道產新鮮打發鮮奶油，冰涼入口即化，奶香輕盈不膩。"
+    group_tip_for_6: "通常上午開館即出現排隊人龍，建議 6 人安排早晨抵達札幌站順道購買，回飯店冷藏保存當作晚間點心。"
+    google_maps_url: "https://maps.app.goo.gl/QKRo36hBCbRXShrk9"
+    coordinates: { lat: 43.067697, lng: 141.349506 }
+
+  - id: "gourmet-06"
+    name: "回転寿しトリトン 北8条光星店 (Toriton)"
+    name_jp: "かいてんずし トリトン きたはちじょうこうせいてん"
+    source: "user_requested_toriton_convenient"
+    region: "札幌・車站周邊"
+    category_type: "restaurant"
+    category_label: "餐廳"
+    sub_category: "頂級迴轉壽司"
+    address: "北海道札幌市東区北8条東5丁目19-1"
+    distance: "JR 札幌站北口搭乘計程車約 5 分鐘（車資約 800 日圓/台）"
+    hours: "11:00 ～ 22:00（L.O. 21:30）"
+    booking_policy: "僅現場抽取號碼牌（全日本分店皆無電話預約）"
+    highlight: "全北海道最具人氣的迴轉壽司王者！鄂霍次克海港口每日直送，生干貝巨大厚實、活北寄貝鮮甜爽脆。光星店是市區交通最方便的分店。"
+    group_tip_for_6: "【6人必勝攻略】建議代表於 10:30 開店前先搭計程車去抽號碼牌；或選擇 14:00～16:30 離峰時段前往，6人分搭 2 台計程車直達，省去走雪路的辛苦。"
+    google_maps_url: "https://www.google.com/maps/search/?api=1&query=回転寿しトリトン+北8条光星店"
+    coordinates: { lat: 43.072212, lng: 141.361952 }
+
+  # ----------------------------------------------------------------------------
+  # 【札幌・大通 / 狸小路】SAPPORO ODORI & TANUKIKOJI
+  # ----------------------------------------------------------------------------
+  - id: "gourmet-05"
+    name: "一夜干しと海鮮丼 できたて屋 時計台店"
+    name_jp: "できたてや とけいだいてん（根室花まる系列）"
+    source: "user_provided_url_5"
+    region: "札幌・大通 / 狸小路"
+    category_type: "restaurant"
+    category_label: "餐廳"
+    sub_category: "現烤一夜干定食・海鮮"
+    address: "北海道札幌市中央区北1条西2丁目1 札幌時計台ビル B1F"
+    distance: "札幌時計台旁，大通公園步行 3 分鐘（飯店步行約 9 分鐘）"
+    hours: "11:00 ～ 22:00（L.O. 21:30 / 全天無午休通時營業）"
+    booking_policy: "現場候位 / 可電話洽詢"
+    highlight: "根室花丸壽司旗下的熟食一夜干定食專門店！秋刀魚、花魚、銀鮭低溫乾燥炭火現烤，後半段倒入特製柴魚高湯製成茶泡飯二吃，極為美味。"
+    group_tip_for_6: "位於札幌鐘樓正對面地下 1 樓，全天無午休！6 人同行不用擔心下午碰上閉門羹，是日本人讚不絕口的高 CP 值好店。"
+    google_maps_url: "https://maps.app.goo.gl/6eDipKEButhvya1N6"
+    coordinates: { lat: 43.0632705, lng: 141.3533782 }
+
+  - id: "gourmet-07"
+    name: "松尾ジンギスカン 札幌大通南1条店"
+    name_jp: "まつおジンギスカン さっぽろおおどおりみなみいちじょうてん"
+    region: "札幌・大通 / 狸小路"
+    category_type: "restaurant"
+    category_label: "餐廳"
+    sub_category: "成吉思汗烤羊肉"
+    address: "北海道札幌市中央区南1条西4丁目16-1 南舘ビル 1F"
+    distance: "從 Wyndham Garden 飯店步行約 5 分鐘"
+    hours: "午餐 11:00～15:00 ｜ 晚餐 16:30～22:30"
+    booking_policy: "強烈建議事先預約（官方網站 / Hot Pepper 可線上訂位）"
+    highlight: "北海道成吉思汗名門，特調蘋果與洋蔥天然醃漬醬汁，羊肉鮮嫩多汁毫無羶味，店內排煙極佳。"
+    group_tip_for_6: "擁有正規大桌與優質排煙，6 人線上訂位即可享受體面舒適的聚餐時光。"
+    google_maps_url: "https://www.google.com/maps/search/?api=1&query=松尾ジンギスカン+札幌大通南1条店"
+    coordinates: { lat: 43.059632, lng: 141.350847 }
+
+  - id: "gourmet-08"
+    name: "札幌海鮮丼専門店 すしどんぶり"
+    name_jp: "さっぽろかいせんどんせんもんてん すしどんぶり"
+    source: "user_provided_address"
+    region: "札幌・大通 / 狸小路"
+    category_type: "restaurant"
+    category_label: "餐廳"
+    sub_category: "豪華海鮮丼・暢飲"
+    address: "北海道札幌市中央区南3条西5丁目24 からくさホテル札幌 1F"
+    distance: "從飯店步行僅約 3～4 分鐘（狸小路 5 丁目內）"
+    hours: "11:30 ～ 22:30（全天無午休通時營業）"
+    booking_policy: "可事先線上預約（支援 TableCheck 24小時預約系統）"
+    highlight: "嚴選甜蝦、海膽、干貝、帝王蟹與鮭魚卵組成的豪華海鮮丼名店。提供 30 分鐘飲料與生啤酒暢飲加購。"
+    group_tip_for_6: "距離飯店極近且支援 TableCheck 線上預約，對 6 人團體最為省心，不用在寒風雪地排隊。"
+    google_maps_url: "https://www.google.com/maps/search/?api=1&query=札幌海鮮丼専門店+すしどんぶり"
+    coordinates: { lat: 43.057392, lng: 141.350614 }
+
+  - id: "gourmet-09"
+    name: "シハチ鮮魚店 狸COMICHI店"
+    name_jp: "しはちせんぎょてん たぬきこみちてん"
+    region: "札幌・大通 / 狸小路"
+    category_type: "restaurant"
+    category_label: "餐廳"
+    sub_category: "產地鮮魚・海鮮丼居酒屋"
+    address: "北海道札幌市中央区南2条西2丁目5 狸COMICHI 1F"
+    distance: "從飯店沿狸小路步行約 6～7 分鐘（狸小路 2 丁目拱廊直通）"
+    hours: "午餐 11:00～15:00 ｜ 晚餐 16:00～23:00"
+    booking_policy: "午餐僅現場排隊 ｜ 晚餐開放電話預約 (+81 11-590-4899)"
+    highlight: "老字號鮮魚批發商直營，以視覺震撼、份量溢出來的極上旬海鮮丼打響名號。晚間轉為熱鬧居酒屋，提供刺身大盛合與在地地酒。"
+    group_tip_for_6: "集合 20 間在地美食的現代文青橫丁商場，氣氛熱鬧極佳！晚餐 6 人聚餐建議先致電訂位。"
+    google_maps_url: "https://www.google.com/maps/search/?api=1&query=シハチ鮮魚店+狸COMICHI店"
+    coordinates: { lat: 43.058371, lng: 141.355102 }
+
+  - id: "gourmet-10"
+    name: "INITIAL SAPPORO (夜間收尾聖代・調酒)"
+    name_jp: "INITIAL SAPPORO（イニシャル サッポロ）"
+    region: "札幌・大通 / 狸小路"
+    category_type: "sweets"
+    category_label: "點心店"
+    sub_category: "收尾聖代・調酒"
+    address: "北海道札幌市中央区南3条西5丁目36-1 F・DRESS五番街ビル 2F"
+    distance: "從飯店步行僅約 3 分鐘（就在狸小路 5 丁目內）"
+    hours: "週一至週六 15:00 ～ 24:00 ｜ 週日 15:00 ～ 23:00"
+    booking_policy: "可事先線上預約（Tabelog / Retty 平台）"
+    highlight: "札幌知名的夜間收尾聖代文化代表。甜點造型宛如當代雕塑，嚴選北海道純濃牛乳霜淇淋、當令新鮮水果與微醺甜酒混搭。"
+    group_tip_for_6: "極簡清水模風格，離飯店極近，是晚餐後 6 人散步品味甜點微醺的最佳句點。"
+    google_maps_url: "https://www.google.com/maps/search/?api=1&query=INITIAL+SAPPORO+札幌"
+    coordinates: { lat: 43.057053, lng: 141.350882 }
+
+  # ----------------------------------------------------------------------------
+  # 【札幌・薄野地區】SAPPORO SUSUKINO
+  # ----------------------------------------------------------------------------
+  - id: "gourmet-04"
+    name: "スープカリー SHO-RIN すすきの本店"
+    name_jp: "スープカリー ショーリン すすきのほんてん"
+    source: "user_provided_url_4"
+    region: "札幌・薄野 (Susukino)"
+    category_type: "restaurant"
+    category_label: "餐廳"
+    sub_category: "老字號湯咖哩"
+    address: "北海道札幌市中央区南5条西3丁目 グランド太陽ビル 1F"
+    distance: "地下鐵薄野站步行 2 分鐘（飯店步行約 7 分鐘）"
+    hours: "週一至週六 17:00 ～ 翌日 03:00 ｜ 週日 17:00 ～ 24:00"
+    booking_policy: "現場候位（主要依序入座）"
+    highlight: "札幌湯咖哩元祖級老牌之一。豬骨、雞骨與多種道產蔬菜慢火細熬超過 8 小時，雞腿燉至骨肉分離，深夜寒夜裡來上一碗無比暖心。"
+    group_tip_for_6: "營業至深夜凌晨 3 點！若晚餐逛得較晚或想吃宵夜，這家絕對是薄野地區的首選之一。"
+    google_maps_url: "https://maps.app.goo.gl/qAPhS8mwK7LNFtS78"
+    coordinates: { lat: 43.0548876, lng: 141.3541422 }
+
+  - id: "gourmet-11"
+    name: "Soup Curry Suage+ 本店"
+    name_jp: "すあげプラス 本店"
+    region: "札幌・薄野 (Susukino)"
+    category_type: "restaurant"
+    category_label: "餐廳"
+    sub_category: "排隊名門湯咖哩"
+    address: "北海道札幌市中央区南4条西5丁目6-1 都志松ビル 2F"
+    distance: "從飯店步行約 4～5 分鐘（狸小路 5 丁目旁巷內）"
+    hours: "平日 11:30～21:00 ｜ 週末 11:00～21:00 (全天無休)"
+    booking_policy: "不可預約（僅現場候位）"
+    highlight: "炭烤知床雞肉串與道地甘醇香料湯底，不油膩且香氣撲鼻，是抵達北海道第一餐暖胃的絕佳首選。"
+    group_tip_for_6: "下午一點半剛好避開正午排隊尖峰；若本店客滿，同街區 1 分鐘還有二號店「Suage 2」可分流。"
+    google_maps_url: "https://www.google.com/maps/search/?api=1&query=Soup+Curry+Suage%2B+本店+札幌"
+    coordinates: { lat: 43.055912, lng: 141.351278 }
+
+  - id: "gourmet-12"
+    name: "札幌かに家 本店 (Sapporo Kaniya)"
+    name_jp: "さっぽろかにや ほんてん"
+    region: "札幌・薄野 (Susukino)"
+    category_type: "restaurant"
+    category_label: "餐廳"
+    sub_category: "頂級螃蟹全席"
+    address: "北海道札幌市中央区南4条西2丁目11"
+    distance: "從飯店步行約 7～8 分鐘（薄野站 2 號出口旁）"
+    hours: "午餐 11:00～15:00 ｜ 晚餐 17:00～22:00"
+    booking_policy: "強烈建議事先預約（官網 / 一休.com 可線上預訂）"
+    highlight: "薄野最具代表性的整棟螃蟹專門料理大樓。提供松葉蟹刺身、炭烤帝王蟹腳與濃郁蟹肉火鍋，儀式感十足。"
+    group_tip_for_6: "6 人建議提前預約獨立日式包廂（個室），享受專人服務與不被打擾的精緻聚會氛圍。"
+    google_maps_url: "https://www.google.com/maps/search/?api=1&query=札幌かに家+本店"
+    coordinates: { lat: 43.056087, lng: 141.355912 }
+
+  - id: "gourmet-13"
+    name: "炭焼・寿し処 炙屋 総本店 (Aburiya)"
+    name_jp: "すみやき すしどころ あぶりや そうほんてん"
+    region: "札幌・薄野 (Susukino)"
+    category_type: "restaurant"
+    category_label: "餐廳"
+    sub_category: "精緻居酒屋・爐端燒"
+    address: "北海道札幌市中央区南5条西3丁目 ANAホリデイ・イン札幌すすきの B1F"
+    distance: "從飯店步行約 7 分鐘（ANA Holiday Inn 薄野地下一樓）"
+    hours: "晚餐 17:00 ～ 22:00 (L.O. 21:15)"
+    booking_policy: "建議預約（ebica 官方系統 / 一休.com 可線上預訂）"
+    highlight: "沉穩低調的高級大人風居酒屋。主打北海道各港口當日產地直送刺身、炭火爐端燒時令魚與道地生啤酒，極具生活雜誌質感。"
+    group_tip_for_6: "設有舒適的掘式榻榻米多人座席，每人用餐時間上限 2 小時，下雪夜圍坐爐端燒格外溫暖。"
+    google_maps_url: "https://www.google.com/maps/search/?api=1&query=炙屋+総本店+札幌"
+    coordinates: { lat: 43.054321, lng: 141.354678 }
+
+  - id: "gourmet-14"
+    name: "弟子屈拉麵 札幌らーめん横丁店"
+    name_jp: "てしかがらーめん さっぽろらーめんよこちょうてん"
+    region: "札幌・薄野 (Susukino)"
+    category_type: "restaurant"
+    category_label: "餐廳"
+    sub_category: "摩周湖甜味噌拉麵"
+    address: "北海道札幌市中央区南5条西3丁目 元祖さっぽろラーメン横丁（N・グランデビル 1F）"
+    distance: "從飯店步行約 8 分鐘（薄野元祖拉麵橫丁內）"
+    hours: "平日 11:00～15:30、16:30～翌日 01:00 ｜ 週五六至 02:00"
+    booking_policy: "現場排隊票券機點餐（全店約 8 席吧台）"
+    highlight: "來自道東弟子屈的傳奇拉麵。以摩周湖純淨名水、北海道大豆甜味噌與豚骨高湯細火熬煮，招牌「烤五花燒豚味噌拉麵」與「魚介醬油拉麵」香氣濃烈。"
+    group_tip_for_6: "店內僅有 8 個吧台座位。6 人同行請有拆成 2～3 組依序入座的心理準備，極為適合當作深夜暖身宵夜！"
+    google_maps_url: "https://www.google.com/maps/search/?api=1&query=弟子屈ラーメン+札幌ラーメン横丁店"
+    coordinates: { lat: 43.054512, lng: 141.354231 }
+
+  - id: "gourmet-15"
+    name: "若鶏時代なると 本店 (Naruto)"
+    name_jp: "わかどりじだい なると ほんてん"
+    region: "小樽 (Otaru)"
+    category_type: "restaurant"
+    category_label: "餐廳"
+    sub_category: "小樽國民美食・炸半雞定食"
+    address: "北海道小樽市稲穂3丁目16番13号（梁川通）"
+    distance: "JR 小樽站步行約 7～8 分鐘（就在 cafe BAAL 同條街）"
+    hours: "11:00 ～ 21:00 (L.O. 20:30 / 全天無午休通時營業)"
+    booking_policy: "可電話預約 (+81 134-32-3280) ｜ 亦可現場抽號碼牌"
+    highlight: "創立於 1952 年的小樽傳奇！招牌「金黃炸半雞」外皮極度酥脆卡滋、撕開時肉汁爆漿。每人一份炸半雞定食，再配幾貫握壽司，份量十足且極為過癮。"
+    group_tip_for_6: "店內多達 270 席，有大型桌位與榻榻米宴會席，6 人同行最不用擔心坐不下！入座後拿桌牌至櫃台點餐先結帳即可。"
+    google_maps_url: "https://www.google.com/maps/search/?api=1&query=若鶏時代なると+本店"
+    coordinates: { lat: 43.199342, lng: 140.994112 }
+
+  - id: "gourmet-16"
+    name: "おたる政寿司 本店 (Otaru Masazushi)"
+    name_jp: "おたるまさずし ほんてん"
+    region: "小樽 (Otaru)"
+    category_type: "restaurant"
+    category_label: "餐廳"
+    sub_category: "壽司屋通名門・頂級握壽司"
+    address: "北海道小樽市花園1丁目1番1号（壽司屋通）"
+    distance: "小樽運河步行約 10 分鐘（JR 小樽站搭計程車 3 分鐘）"
+    hours: "午餐 11:00～15:00 ｜ 晚餐 17:00～21:00 (L.O. 20:30 / 週三公休)"
+    booking_policy: "強烈建議事先線上預約（支援 TableCheck 繁體中文系統）"
+    highlight: "小樽壽司屋通最具聲望的頂級殿堂。名物「烏賊素麵佐海膽蛋黃汁」、極上黑鮪魚與時令生海膽，刀工與鮮度皆屬日本頂級水準。"
+    group_tip_for_6: "2 樓設有專屬獨立和式/洋式包廂（個室），6 人預訂包廂不用擔心被打散，能優雅享受頂級握壽司盛宴。"
+    google_maps_url: "https://www.google.com/maps/search/?api=1&query=おたる政寿司+本店"
+    coordinates: { lat: 43.192412, lng: 140.999812 }
+
+  - id: "gourmet-17"
+    name: "小樽ビール 小樽倉庫 No.1"
+    name_jp: "おたるビール おたるそうこナンバーワン"
+    region: "小樽 (Otaru)"
+    category_type: "restaurant"
+    category_label: "餐廳"
+    sub_category: "1924年石造倉庫啤酒屋・德式生啤與烤豬腳"
+    address: "北海道小樽市港町5-4（小樽運河旁倉庫群）"
+    distance: "就在小樽運河正前方！淺草橋拍完照步行 1 分鐘直達"
+    hours: "11:00 ～ 22:00 (餐點 L.O. 21:00 / 飲品 L.O. 21:30)"
+    booking_policy: "支援電話預約 (+81 134-21-2323) ｜ 亦可現場登記候位"
+    highlight: "坐落於 1924 年歷史石造倉庫內，店中央聳立著運作中的銅製釀酒鍋。供應無濾過德式小樽精釀生啤酒、酥脆巴伐利亞烤豬腳與炭烤香腸。"
+    group_tip_for_6: "店內擁有 148 席德式長木桌，極適合 6 人圍坐暢飲！週四與週六晚間還有 2 小時生啤酒暢飲活動（約 2,600 日圓/人）。"
+    google_maps_url: "https://www.google.com/maps/search/?api=1&query=小樽ビール+小樽倉庫No.1"
+    coordinates: { lat: 43.197912, lng: 141.004112 }
+
+  - id: "gourmet-18"
+    name: "小樽 魚真 (Uomasa)"
+    name_jp: "うおまさ / Uomasa"
+    region: "小樽 (Otaru)"
+    category_type: "restaurant"
+    category_label: "餐廳"
+    sub_category: "在地人私房海鮮居酒屋・焗烤海膽起司馬鈴薯"
+    address: "北海道小樽市稲穂2丁目5-11"
+    distance: "JR 小樽站步行約 5～7 分鐘（靜巷斜坡上）"
+    hours: "午餐 12:00～14:00 ｜ 晚餐 16:00～20:15 (L.O. 19:30 / 週日公休)"
+    booking_policy: "可事先電話預約 (+81 134-22-0456)"
+    highlight: "小樽在地老饕最愛的隱藏版海鮮壽司名店！食材新鮮、價格實惠，點握壽司皆免費附贈一壺鮮甜土瓶蒸。招牌「魚真燒」將馬鈴薯鋪滿海膽與起司焗烤，無比誘人。"
+    group_tip_for_6: "店內設有 6～8 人專屬榻榻米和室小包廂。6 人同行強烈建議請飯店或信用卡秘書提前電話預約席位。"
+    google_maps_url: "https://www.google.com/maps/search/?api=1&query=小樽+魚真"
+    coordinates: { lat: 43.196512, lng: 140.998112 }
+
+  - id: "gourmet-19"
+    name: "庄坊番屋 (Shobo Banya)"
+    name_jp: "しょうぼうばんや"
+    region: "小樽 (Otaru)"
+    category_type: "restaurant"
+    category_label: "餐廳"
+    sub_category: "1927年消防署古蹟海鮮盛宴・生食丼與熟食鰻魚天婦羅"
+    address: "北海道小樽市花園2丁目6-10"
+    distance: "小樽運河步行約 12～15 分鐘（JR 小樽站搭計程車 4 分鐘）"
+    hours: "11:30 ～ 21:30 (L.O. 20:30 / 週三公休)"
+    booking_policy: "僅限電話預約 (+81 134-29-0119)"
+    highlight: "由 1927 年歷史古蹟「舊小樽消防署本部」改建，保留厚實石壁與挑高木桁架。主打鋪滿海膽、鮑魚與鮭魚卵的豪華「番屋丼」，熟食鰻魚飯與天婦羅亦極富盛名。"
+    group_tip_for_6: "店內近 300 席，2 樓有寬敞和室包廂。同行若有不敢吃生食的成員，這裡的炭烤鰻魚飯與酥脆天婦羅盛合水準極佳！(注意：本店僅收日幣現金)"
+    google_maps_url: "https://www.google.com/maps/search/?api=1&query=小樽+庄坊番屋"
+    coordinates: { lat: 43.191112, lng: 141.000212 }
