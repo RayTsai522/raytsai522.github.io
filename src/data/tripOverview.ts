@@ -20,6 +20,7 @@ export const tripOverview: TripOverview = {
   specialEvents: [
     '札幌白色燈樹節 (Sapporo White Illumination) ｜ 大通公園 3～5 丁目幾何水晶光雕',
     '慕尼黑聖誕市集 (German Christmas Market) ｜ 大通公園 2 丁目歐風木造小屋',
+    '小樽運河煤氣燈散策 (Otaru Canal Gas Lamps) ｜ 63 盞瓦斯燈藍調雪景與百年石庫',
     '手稻山冬奧粉雪滑雪體驗 ｜ 奧林匹亞區粉雪與璀璨夜滑',
   ],
 }
