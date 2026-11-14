@@ -1,11 +1,42 @@
-<script setup lang="ts"></script>
+<script setup lang="ts">
+import NavbarHeader from '@/components/NavbarHeader.vue'
+import HeroSection from '@/components/HeroSection.vue'
+import FlightCardSection from '@/components/FlightCardSection.vue'
+import DailyItinerarySection from '@/components/DailyItinerarySection.vue'
+import AccommodationSection from '@/components/AccommodationSection.vue'
+import ChecklistSection from '@/components/ChecklistSection.vue'
+import GourmetDirectorySection from '@/components/GourmetDirectorySection.vue'
+import MagazineFooter from '@/components/MagazineFooter.vue'
+</script>
 
 <template>
-  <h1>You did it!</h1>
-  <p>
-    Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
-    documentation
-  </p>
+  <div class="magazine-app">
+    <!-- Sticky Header -->
+    <NavbarHeader />
+
+    <!-- Main Content Stream -->
+    <main>
+      <HeroSection />
+      <FlightCardSection />
+      <DailyItinerarySection />
+      <AccommodationSection />
+      <ChecklistSection />
+      <GourmetDirectorySection />
+    </main>
+
+    <!-- Magazine Colophon & Footer -->
+    <MagazineFooter />
+  </div>
 </template>
 
-<style scoped></style>
+<style scoped>
+.magazine-app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex-grow: 1;
+}
+</style>

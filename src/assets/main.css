@@ -1,0 +1,272 @@
+/* ==============================================================================
+   SAPPORO JOURNAL ｜ Design Tokens & Global Editorial Typography
+   ============================================================================== */
+
+:root {
+  /* Cream White (溫潤紙張質地底色) */
+  --color-cream-pure: #ffffff;
+  --color-cream-base: #faf8f5;
+  --color-cream-warm: #f4efea;
+
+  /* Mist Grey (分隔線、副標、邊框) */
+  --color-mist-light: #f0ede8;
+  --color-mist-border: #e5e1d8;
+  --color-mist-text: #9b968d;
+
+  /* Morandi Blue (刊號標籤、地標 Badge、章節強調色) */
+  --color-morandi-light: #edf2f5;
+  --color-morandi-main: #5e7382;
+  --color-morandi-dark: #3e515e;
+
+  /* Dark Charcoal (深炭灰，避免死黑) */
+  --color-charcoal-light: #47433f;
+  --color-charcoal-main: #242220;
+
+  /* Highlights & Badges */
+  --color-stamp-red: #a24338;
+  --color-stamp-bg: #faf1f0;
+  --color-pine-green: #445e53;
+  --color-amber-gold: #c28741;
+  --color-tag-jr: #3e515e;
+  --color-tag-taxi: #8a6234;
+  --color-tag-subway: #445e53;
+  --color-tag-bus: #4a5c68;
+  --color-tag-walk: #6d665e;
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', 'Noto Serif TC', 'Songti TC', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', 'Noto Sans TC', 'PingFang TC', -apple-system, sans-serif;
+
+  /* Radius & Shadows */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --shadow-paper: 0 4px 20px rgba(36, 34, 32, 0.05);
+  --shadow-polaroid: 0 10px 28px rgba(36, 34, 32, 0.08), 0 1px 4px rgba(36, 34, 32, 0.04);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  background-color: var(--color-cream-base);
+  color: var(--color-charcoal-main);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-height: 100vh;
+  line-height: 1.7;
+  overflow-x: hidden;
+  background-color: var(--color-cream-base);
+  background-image: radial-gradient(rgba(155, 150, 141, 0.08) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Typography Defaults */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  color: var(--color-charcoal-main);
+  letter-spacing: 0.02em;
+  line-height: 1.25;
+}
+
+p {
+  color: var(--color-charcoal-light);
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+/* Editorial Container */
+.editorial-container {
+  width: 100%;
+  max-width: 1120px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .editorial-container {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+}
+
+/* Magazine Section Dividers */
+.editorial-section {
+  padding-top: 4.5rem;
+  padding-bottom: 4.5rem;
+  border-bottom: 1px solid var(--color-mist-border);
+}
+
+@media (min-width: 768px) {
+  .editorial-section {
+    padding-top: 6.5rem;
+    padding-bottom: 6.5rem;
+  }
+}
+
+/* Editorial Header Block */
+.section-header {
+  text-align: center;
+  margin-bottom: 3.5rem;
+}
+
+.section-label {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--color-morandi-main);
+  background-color: var(--color-morandi-light);
+  padding: 0.25rem 0.85rem;
+  border-radius: 9999px;
+  margin-bottom: 0.75rem;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  color: var(--color-charcoal-main);
+}
+
+@media (min-width: 768px) {
+  .section-title {
+    font-size: 2.75rem;
+  }
+}
+
+.section-subtitle {
+  max-width: 580px;
+  margin-left: auto;
+  margin-right: auto;
+  color: var(--color-mist-text);
+  font-size: 0.95rem;
+  font-style: italic;
+  font-family: var(--font-serif);
+}
+
+/* Editorial Stamp & Badges */
+.stamp-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  font-weight: 600;
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--radius-sm);
+  border: 1px dashed var(--color-stamp-red);
+  color: var(--color-stamp-red);
+  background-color: var(--color-stamp-bg);
+}
+
+/* Polaroid & Film Frame Styling */
+.polaroid-card {
+  background: var(--color-cream-pure);
+  border: 1px solid var(--color-mist-border);
+  box-shadow: var(--shadow-polaroid);
+  padding: 0.85rem 0.85rem 1.25rem 0.85rem;
+  border-radius: var(--radius-sm);
+  transition:
+    transform 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.3s ease;
+}
+
+.polaroid-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 36px rgba(36, 34, 32, 0.12);
+}
+
+/* Subtle Floating Animations */
+@keyframes floatSubtle {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes gentlePulse {
+  0%,
+  100% {
+    opacity: 0.85;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.02);
+  }
+}
+
+@keyframes bouncyEntrance {
+  0% {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+  60% {
+    opacity: 1;
+    transform: translateY(-2px) scale(1.005);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.anim-float {
+  animation: floatSubtle 4s ease-in-out infinite;
+}
+
+.anim-pulse {
+  animation: gentlePulse 3.5s ease-in-out infinite;
+}
+
+.anim-bounce-in {
+  animation: bouncyEntrance 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+/* Prefers Reduced Motion Accessibility Support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .anim-float,
+  .anim-pulse,
+  .anim-bounce-in {
+    animation: none !important;
+    transform: none !important;
+  }
+}

@@ -1,11 +1,64 @@
 import { describe, it, expect } from 'vitest'
-
 import { mount } from '@vue/test-utils'
 import App from '../App.vue'
 
 describe('App', () => {
-  it('mounts renders properly', () => {
+  it('mounts and renders SAPPORO JOURNAL magazine title and core sections', () => {
     const wrapper = mount(App)
-    expect(wrapper.text()).toContain('You did it!')
+
+    // Magazine Header & Title
+    expect(wrapper.text()).toContain('SAPPORO JOURNAL')
+    expect(wrapper.text()).toContain('札幌冬日散策特刊')
+
+    // Flight Information
+    expect(wrapper.text()).toContain('往返北國航班')
+    expect(wrapper.text()).toContain('IT 234')
+    expect(wrapper.text()).toContain('IT 235')
+
+    // Daily Itinerary
+    expect(wrapper.text()).toContain('每日散策行事曆')
+    expect(wrapper.text()).toContain('DAY 01')
+
+    // Accommodations
+    expect(wrapper.text()).toContain('旅途之居所')
+    expect(wrapper.text()).toContain('札幌大通溫德姆花園酒店')
+    expect(wrapper.text()).toContain('札幌琴似包棟民宿')
+
+    // Checklists
+    expect(wrapper.text()).toContain('行前必備 ＆ 行李清單')
+    expect(wrapper.text()).toContain('出發前必辦清單')
+
+    // Culinary
+    expect(wrapper.text()).toContain('美饌 ＆ 伴手禮指南')
+  })
+
+  it('allows day tab switching in DailyItinerarySection', async () => {
+    const wrapper = mount(App)
+
+    // Initially on Day 1
+    expect(wrapper.text()).toContain('雪境序曲')
+
+    // Click Day 2 Tab
+    const dayButtons = wrapper.findAll('.date-tab-btn')
+    expect(dayButtons.length).toBe(6)
+
+    const day2Btn = dayButtons[1]
+    expect(day2Btn).toBeDefined()
+    await day2Btn!.trigger('click')
+    expect(wrapper.text()).toContain('港町藍調')
+  })
+
+  it('allows checking checklist items and updates progress', async () => {
+    const wrapper = mount(App)
+
+    const checkRows = wrapper.findAll('.check-row')
+    expect(checkRows.length).toBeGreaterThan(0)
+
+    const firstRow = checkRows[0]
+    expect(firstRow).toBeDefined()
+    await firstRow!.trigger('click')
+
+    // The first item should now have box-checked
+    expect(wrapper.find('.box-checked').exists()).toBe(true)
   })
 })
