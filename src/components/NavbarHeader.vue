@@ -59,7 +59,7 @@ const handleNavClick = (event: MouseEvent, href: string) => {
         <div class="countdown-pill" title="2026-12-11 出發倒數">
           <span class="pill-dot"></span>
           <span v-if="!isDeparted" class="pill-text"
-            >距出發 <strong>{{ days }}</strong> 天</span
+            ><span class="pill-prefix">距出發 </span><strong>{{ days }}</strong> 天</span
           >
           <span v-else class="pill-text">旅程進行中</span>
         </div>
@@ -128,12 +128,15 @@ const handleNavClick = (event: MouseEvent, href: string) => {
   align-items: center;
   justify-content: space-between;
   height: 4rem;
+  gap: 0.5rem;
 }
 
 .nav-brand {
   display: flex;
   align-items: baseline;
-  gap: 0.6rem;
+  gap: 0.5rem;
+  min-width: 0;
+  flex-shrink: 1;
 }
 
 .brand-vol {
@@ -145,6 +148,7 @@ const handleNavClick = (event: MouseEvent, href: string) => {
   background-color: var(--color-morandi-light);
   color: var(--color-morandi-main);
   font-weight: 600;
+  flex-shrink: 0;
 }
 
 .brand-title {
@@ -153,6 +157,7 @@ const handleNavClick = (event: MouseEvent, href: string) => {
   font-weight: 700;
   letter-spacing: 0.08em;
   color: var(--color-charcoal-main);
+  white-space: nowrap;
 }
 
 .nav-links-desktop {
@@ -196,18 +201,21 @@ const handleNavClick = (event: MouseEvent, href: string) => {
 .nav-actions {
   display: flex;
   align-items: center;
-  gap: 0.85rem;
+  gap: 0.65rem;
+  flex-shrink: 0;
 }
 
 .countdown-pill {
   display: inline-flex;
   align-items: center;
-  gap: 0.45rem;
+  gap: 0.4rem;
   background-color: var(--color-cream-pure);
   border: 1px solid var(--color-mist-border);
-  padding: 0.3rem 0.75rem;
+  padding: 0.28rem 0.65rem;
   border-radius: 9999px;
   box-shadow: 0 1px 3px rgba(36, 34, 32, 0.04);
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .pill-dot {
@@ -215,12 +223,43 @@ const handleNavClick = (event: MouseEvent, href: string) => {
   height: 6px;
   border-radius: 50%;
   background-color: var(--color-amber-gold);
+  flex-shrink: 0;
 }
 
 .pill-text {
   font-size: 0.78rem;
   letter-spacing: 0.02em;
   color: var(--color-charcoal-main);
+  white-space: nowrap;
+}
+
+@media (max-width: 480px) {
+  .brand-title {
+    font-size: 1.08rem;
+    letter-spacing: 0.04em;
+  }
+  .brand-vol {
+    display: none;
+  }
+  .nav-actions {
+    gap: 0.45rem;
+  }
+  .countdown-pill {
+    padding: 0.22rem 0.5rem;
+    gap: 0.3rem;
+  }
+  .pill-text {
+    font-size: 0.72rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .pill-prefix {
+    display: none;
+  }
+  .brand-title {
+    font-size: 0.98rem;
+  }
 }
 
 .mobile-menu-btn {
