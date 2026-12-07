@@ -1284,3 +1284,58 @@ gourmet_and_souvenirs:
     group_tip_for_6: "店內近 300 席，2 樓有寬敞和室包廂。同行若有不敢吃生食的成員，這裡的炭烤鰻魚飯與酥脆天婦羅盛合水準極佳！(注意：本店僅收日幣現金)"
     google_maps_url: "https://www.google.com/maps/search/?api=1&query=小樽+庄坊番屋"
     coordinates: { lat: 43.191112, lng: 141.000212 }
+
+  # ----------------------------------------------------------------------------
+  # 【新增精選名店】NEW CURATED SPOTS
+  # ----------------------------------------------------------------------------
+  - id: "gourmet-20"
+    name: "海味 はちきょう いくら御殿"
+    name_jp: "うみ はちきょう いくらごてん"
+    source: "user_provided_share_google_R1WsdkgsVYV5pOdn5"
+    region: "札幌・薄野 / 狸小路"
+    category_type: "restaurant"
+    category_label: "餐廳 / 居酒屋"
+    sub_category: "元祖爆量鮭魚卵蓋飯・漁師料理"
+    address: "北海道札幌市中央区南3条西2丁目1-5 Tabist THE GREEN SAPPORO B1F"
+    distance: "從 Wyndham Garden 飯店步行約 6～7 分鐘（狸小路 2 丁目出口旁）"
+    hours: "週一至週六 18:00～24:00 (L.O. 23:00) ｜ 週日與假日 17:00～23:00 (L.O. 22:00)"
+    booking_policy: "強烈建議事先線上預約（官方 Toreta 系統，現場常客滿）"
+    highlight: "全日本聲名遠播的名物元祖「つっこ飯（Tsukko Meshi）」！店員會圍在桌邊以渾厚宏亮的氣勢高喊「おいさー！おいさー！（Oisa! Oisa!）」，一杓杓將晶瑩剔透的特製醬漬鮭魚卵堆成小山直到溢出碗緣，儀式感與視覺震撼破表！知床羅臼產地直送刺身亦極高水準。（※注意：店規要求つっこ飯一粒都不能剩以示對漁民感恩）。"
+    group_tip_for_6: "【6人熱血聚會首選】店內掛滿大漁旗與漁師番屋木雕，氣氛熱血沸騰！6 人同行可點大份或中份つっこ飯共同見證「おいさー！」倒卵儀式，搭配當季刺身拼盤與花魚料理。強烈建議出發前一個月透過官網線上預約。"
+    google_maps_url: "https://www.google.com/maps/search/?api=1&query=海味+はちきょう+いくら御殿"
+    coordinates: { lat: 43.057212, lng: 141.355812 }
+
+  - id: "gourmet-21"
+    name: "十勝豚丼 いっぴん 北十条店"
+    name_jp: "とかちぶたどん いっぴん きたじゅうじょうてん"
+    source: "user_provided_maps_RVkYGCbGkTVADaWx8"
+    region: "札幌・車站周邊"
+    category_type: "restaurant"
+    category_label: "餐廳"
+    sub_category: "十勝炭火燒肉豚丼專門店"
+    address: "北海道札幌市東区北9条東4丁目1-21"
+    distance: "JR 札幌站北口搭計程車約 4～5 分鐘（車資約 800 日圓/台）"
+    hours: "11:00 ～ 21:00 (L.O. 20:30 / 全天無午休通時營業)"
+    booking_policy: "僅現場候位（翻桌率高，提供專屬停車場）"
+    highlight: "源自帶廣十勝的炭火豚丼霸主！由北海道頂級醬汁老舖「ソラチ (Sorachi)」直營，特選國產豚肉浸入熟成秘製甘醇醬汁，在高溫備長炭上反覆翻烤至焦香誘人，油花與炭香完美融入白米飯。肉片切塊大小、醬汁多寡（タレだく）與肉飯比例皆可客製化。"
+    group_tip_for_6: "離札幌站極近且全天通時營業無午休！若不想在市區商場排隊，6 人可分搭 2 台計程車前往。推薦每人點一份招牌豚丼（可選「肉多醬濃」），再加點一份爽脆白菜漬物與味噌湯，迅速補足熱量。"
+    google_maps_url: "https://maps.app.goo.gl/RVkYGCbGkTVADaWx8"
+    coordinates: { lat: 43.072812, lng: 141.358212 }
+
+  - id: "gourmet-22"
+    name: "いただきコッコちゃん JR琴似駅前店"
+    name_jp: "いただきコッコちゃん JR琴似駅前店"
+    source: "user_provided_maps_RMETNCFeQqAnJHjWA"
+    region: "札幌・琴似生活圈"
+    category_type: "restaurant"
+    category_label: "餐廳 / 居酒屋"
+    sub_category: "金賞炭火燒鳥居酒屋・名物鹽炸雞"
+    address: "北海道札幌市西区琴似1条1丁目1-20（JR 琴似站高架下）"
+    distance: "距離 JR 琴似站東口僅步行 1 分鐘（就在民宿與車站正中間的高架下！）"
+    hours: "平日 17:00～24:00 (L.O. 23:00) ｜ 週末與假日 16:00～24:00 (L.O. 23:00)"
+    booking_policy: "支援線上預約 (Hot Pepper / 官網) ｜ 亦可現場入座"
+    highlight: "榮獲全日本炸雞大賽（からあげグランプリ）最高金賞的名物「鹽味炸雞 (塩ザンギ)」！使用北海道國產雞肉，肉質多汁酥香。備長炭現烤各式燒鳥串燒、多口味手打雞肉丸（月見つくね）、知床雞肉串，配上一杯透心涼的生啤酒，是在地打工族與居民的放鬆聖地。"
+    group_tip_for_6: "【琴似民宿地利之王】離我們包棟民宿步行僅 1 分鐘！滑雪回程下電車出站直接走進去大口吃串燒乾杯，吃飽喝足過個小馬路 60 秒就回到房間洗澡休息，不用再搭車轉乘，對滑雪後的 6 人團隊無比省心！"
+    google_maps_url: "https://maps.app.goo.gl/RMETNCFeQqAnJHjWA"
+    coordinates: { lat: 43.081812, lng: 141.306512 }
+

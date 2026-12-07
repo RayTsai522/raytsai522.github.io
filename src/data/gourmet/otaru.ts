@@ -1,0 +1,130 @@
+import type { GourmetItem } from '@/types/itinerary'
+
+export const otaruGourmetList: GourmetItem[] = [
+  {
+    id: 'gourmet-01',
+    name: 'LeTAO 小樽運河店 三番庫咖啡',
+    nameJp: 'ルタオ小樽運河店 三番庫カフェ',
+    region: '小樽 (Otaru)',
+    categoryType: 'sweets',
+    categoryLabel: '點心店',
+    subCategory: '石造倉庫下午茶・伴手禮',
+    address: '北海道小樽市色内1丁目4-15',
+    distance: '小樽運河散策道步行約 2 分鐘（中央橋與淺草橋之間）',
+    hours: '10:00 ～ 18:00（咖啡廳 L.O. 17:30）',
+    bookingPolicy: '僅現場候位（咖啡廳不接受事先訂位）',
+    highlight:
+      '由歷史悠久的小樽「三番庫」石造倉庫改建。1樓為 LeTAO 伴手禮專區（雙層乳酪蛋糕、夾心餅乾）；2樓為高挑木樑的三番庫咖啡廳，品嚐現烤蘋果派與手沖咖啡。',
+    groupTipFor6:
+      '小樽漫步的極佳歇腳處！2樓咖啡廳挑高空間舒適，6人點不同的甜點起司盤分食，採買伴手禮還可直接在 1 樓免稅結帳。',
+    googleMapsUrl: 'https://maps.app.goo.gl/BhAPC6VzK3UMhprg7',
+  },
+  {
+    id: 'gourmet-02',
+    name: 'cafe BAAL (小樽隱士咖啡館)',
+    nameJp: 'cafe BAAL（カフェ バール）',
+    region: '小樽 (Otaru)',
+    categoryType: 'sweets',
+    categoryLabel: '點心 / 餐廳',
+    subCategory: '焦香牛排丼・自家焙煎咖啡',
+    address: '北海道小樽市稲穂3丁目16-13',
+    distance: 'JR 小樽站步行約 5～7 分鐘（靜謐住宅巷弄內）',
+    hours: '11:30 ～ 18:00（午餐 11:30～14:30，不定休）',
+    bookingPolicy: '現場入座（不設大型預約）',
+    highlight:
+      '遠離觀光喧囂的小樽隱士感文青咖啡店，木質調與洗鍊混凝土交織，手作巴斯克乳酪蛋糕、法式千層與自家深焙手沖咖啡令人驚艷，招牌厚切牛排丼焦香軟嫩。',
+    groupTipFor6:
+      '店內座席較精簡寧靜，6 人同行建議放低交談音量、分成 2 桌小憩，是午餐或沉澱心靈的優質咖啡館。',
+    googleMapsUrl: 'https://maps.app.goo.gl/M9bmioHCYfJSxVHF6',
+  },
+  {
+    id: 'gourmet-15',
+    name: '若鶏時代なると 本店 (Naruto)',
+    nameJp: 'わかどりじだい なると ほんてん',
+    region: '小樽 (Otaru)',
+    categoryType: 'restaurant',
+    categoryLabel: '餐廳',
+    subCategory: '小樽國民美食・炸半雞定食',
+    address: '北海道小樽市稲穂3丁目16番13号（梁川通）',
+    distance: 'JR 小樽站步行約 7～8 分鐘（就在 cafe BAAL 同條街）',
+    hours: '11:00 ～ 21:00 (L.O. 20:30 / 全天無午休通時營業)',
+    bookingPolicy: '可電話預約 (+81 134-32-3280) ｜ 亦可現場抽號碼牌',
+    highlight:
+      '創立於 1952 年的小樽傳奇！招牌「金黃炸半雞」外皮極度酥脆卡滋、撕開時肉汁爆漿。每人一份炸半雞定食，再配幾貫握壽司，份量十足且極為過癮。',
+    groupTipFor6:
+      '店內多達 270 席，有大型桌位與榻榻米宴會席，6 人同行最不用擔心坐不下！入座後拿桌牌至櫃台點餐先結帳即可。',
+    googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=若鶏時代なると+本店',
+  },
+  {
+    id: 'gourmet-16',
+    name: 'おたる政寿司 本店 (Otaru Masazushi)',
+    nameJp: 'おたるまさずし ほんてん',
+    region: '小樽 (Otaru)',
+    categoryType: 'restaurant',
+    categoryLabel: '餐廳',
+    subCategory: '壽司屋通名門・頂級握壽司',
+    address: '北海道小樽市花園1丁目1番1号（壽司屋通）',
+    distance: '小樽運河步行約 10 分鐘（JR 小樽站搭計程車 3 分鐘）',
+    hours: '午餐 11:00～15:00 ｜ 晚餐 17:00～21:00 (L.O. 20:30 / 週三公休)',
+    bookingPolicy: '強烈建議事先線上預約（支援 TableCheck 繁體中文系統）',
+    highlight:
+      '小樽壽司屋通最具聲望的頂級殿堂。名物「烏賊素麵佐海膽蛋黃汁」、極上黑鮪魚與時令生海膽，刀工與鮮度皆屬日本頂級水準。',
+    groupTipFor6:
+      '2 樓設有專屬獨立和式/洋式包廂（個室），6 人預訂包廂不用擔心被打散，能優雅享受頂級握壽司盛宴。',
+    googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=おたる政寿司+本店',
+  },
+  {
+    id: 'gourmet-17',
+    name: '小樽ビール 小樽倉庫 No.1',
+    nameJp: 'おたるビール おたるそうこナンバーワン',
+    region: '小樽 (Otaru)',
+    categoryType: 'restaurant',
+    categoryLabel: '餐廳 / 啤酒屋',
+    subCategory: '1924年石造倉庫啤酒屋・德式生啤與烤豬腳',
+    address: '北海道小樽市港町5-4（小樽運河旁倉庫群）',
+    distance: '就在小樽運河正前方！淺草橋拍完照步行 1 分鐘直達',
+    hours: '11:00 ～ 22:00 (餐點 L.O. 21:00 / 飲品 L.O. 21:30)',
+    bookingPolicy: '支援電話預約 (+81 134-21-2323) ｜ 亦可現場登記候位',
+    highlight:
+      '坐落於 1924 年歷史石造倉庫內，店中央聳立著運作中的銅製釀酒鍋。供應無濾過德式小樽精釀生啤酒、酥脆巴伐利亞烤豬腳與炭烤香腸。',
+    groupTipFor6:
+      '店內擁有 148 席德式長木桌，極適合 6 人圍坐暢飲！週四與週六晚間還有 2 小時生啤酒暢飲活動（約 2,600 日圓/人）。',
+    googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=小樽ビール+小樽倉庫No.1',
+  },
+  {
+    id: 'gourmet-18',
+    name: '小樽 魚真 (Uomasa)',
+    nameJp: 'うおまさ / Uomasa',
+    region: '小樽 (Otaru)',
+    categoryType: 'restaurant',
+    categoryLabel: '餐廳',
+    subCategory: '在地人私房海鮮居酒屋・焗烤海膽起司馬鈴薯',
+    address: '北海道小樽市稲穂2丁目5-11',
+    distance: 'JR 小樽站步行約 5～7 分鐘（靜巷斜坡上）',
+    hours: '午餐 12:00～14:00 ｜ 晚餐 16:00～20:15 (L.O. 19:30 / 週日公休)',
+    bookingPolicy: '可事先電話預約 (+81 134-22-0456)',
+    highlight:
+      '小樽在地老饕最愛的隱藏版海鮮壽司名店！食材新鮮、價格實惠，點握壽司皆免費附贈一壺鮮甜土瓶蒸。招牌「魚真燒」將馬鈴薯鋪滿海膽與起司焗烤，無比誘人。',
+    groupTipFor6:
+      '店內設有 6～8 人專屬榻榻米和室小包廂。6 人同行強烈建議請飯店或信用卡秘書提前電話預約席位。',
+    googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=小樽+魚真',
+  },
+  {
+    id: 'gourmet-19',
+    name: '庄坊番屋 (Shobo Banya)',
+    nameJp: 'しょうぼうばんや',
+    region: '小樽 (Otaru)',
+    categoryType: 'restaurant',
+    categoryLabel: '餐廳',
+    subCategory: '1927年消防署古蹟海鮮盛宴・生食丼與熟食鰻魚天婦羅',
+    address: '北海道小樽市花園2丁目6-10',
+    distance: '小樽運河步行約 12～15 分鐘（JR 小樽站搭計程車 4 分鐘）',
+    hours: '11:30 ～ 21:30 (L.O. 20:30 / 週三公休)',
+    bookingPolicy: '僅限電話預約 (+81 134-29-0119)',
+    highlight:
+      '由 1927 年歷史古蹟「舊小樽消防署本部」改建，保留厚實石壁與挑高木桁架。主打鋪滿海膽、鮑魚與鮭魚卵的豪華「番屋丼」，熟食鰻魚飯與天婦羅亦極富盛名。',
+    groupTipFor6:
+      '店內近 300 席，2 樓有寬敞和室包廂。同行若有不敢吃生食的成員，這裡的炭烤鰻魚飯與酥脆天婦羅盛合水準極佳！(注意：本店僅收日幣現金)',
+    googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=小樽+庄坊番屋',
+  },
+]

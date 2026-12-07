@@ -1,0 +1,111 @@
+import type { GourmetItem } from '@/types/itinerary'
+
+export const sapporoSusukinoGourmetList: GourmetItem[] = [
+  {
+    id: 'gourmet-04',
+    name: 'スープカリー SHO-RIN すすきの本店',
+    nameJp: 'スープカリー ショーリン すすきのほんてん',
+    region: '札幌・薄野 (Susukino)',
+    categoryType: 'restaurant',
+    categoryLabel: '餐廳',
+    subCategory: '深夜老字號湯咖哩',
+    address: '北海道札幌市中央区南5条西3丁目 グランド太陽ビル 1F',
+    distance: '地下鐵薄野站步行 2 分鐘（飯店步行約 7 分鐘）',
+    hours: '週一至週六 17:00 ～ 翌日 03:00 ｜ 週日 17:00 ～ 24:00',
+    bookingPolicy: '現場候位（主要依序入座）',
+    highlight:
+      '札幌湯咖哩元祖級老牌之一。豬骨、雞骨與多種道產蔬菜慢火細熬超過 8 小時，雞腿燉至骨肉分離，深夜寒夜裡來上一碗無比暖心。',
+    groupTipFor6: '營業至深夜凌晨 3 點！若晚餐逛得較晚或想吃宵夜，這家絕對是薄野地區的首選之一。',
+    googleMapsUrl: 'https://maps.app.goo.gl/qAPhS8mwK7LNFtS78',
+  },
+  {
+    id: 'gourmet-11',
+    name: 'Soup Curry Suage+ 本店',
+    nameJp: 'すあげプラス 本店',
+    region: '札幌・薄野 (Susukino)',
+    categoryType: 'restaurant',
+    categoryLabel: '餐廳',
+    subCategory: '炭烤知床雞排隊名門湯咖哩',
+    address: '北海道札幌市中央区南4条西5丁目6-1 都志松ビル 2F',
+    distance: '從飯店步行約 4～5 分鐘（狸小路 5 丁目旁巷內）',
+    hours: '平日 11:30～21:00 ｜ 週末 11:00～21:00 (全天無休)',
+    bookingPolicy: '不可預約（僅現場候位）',
+    highlight:
+      '炭烤知床雞肉串與道地甘醇香料湯底，不油膩且香氣撲鼻，素炸馬鈴薯鬆軟香甜，是抵達北海道第一餐暖胃的絕佳首選。',
+    groupTipFor6:
+      '下午一點半剛好避開正午排隊尖峰；若本店客滿，同街區 1 分鐘還有二號店「Suage 2」可分流。',
+    googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=Soup+Curry+Suage%2B+本店+札幌',
+  },
+  {
+    id: 'gourmet-12',
+    name: '札幌かに家 本店 (Sapporo Kaniya)',
+    nameJp: 'さっぽろかにや ほんてん',
+    region: '札幌・薄野 (Susukino)',
+    categoryType: 'restaurant',
+    categoryLabel: '餐廳',
+    subCategory: '頂級螃蟹全席・獨立包廂',
+    address: '北海道札幌市中央区南4条西2丁目11',
+    distance: '從飯店步行約 7～8 分鐘（薄野站 2 號出口旁）',
+    hours: '午餐 11:00～15:00 ｜ 晚餐 17:00～22:00',
+    bookingPolicy: '強烈建議事先預約（官網 / 一休.com 可線上預訂）',
+    highlight:
+      '薄野最具代表性的整棟螃蟹專門料理大樓。提供松葉蟹刺身、炭烤帝王蟹腳與濃郁蟹肉火鍋，儀式感十足。',
+    groupTipFor6: '6 人建議提前預約獨立日式包廂（個室），享受專人服務與不被打擾的精緻聚會氛圍。',
+    googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=札幌かに家+本店',
+  },
+  {
+    id: 'gourmet-13',
+    name: '炭焼・寿し処 炙屋 総本店 (Aburiya)',
+    nameJp: 'すみやき すしどころ あぶりや そうほんてん',
+    region: '札幌・薄野 (Susukino)',
+    categoryType: 'restaurant',
+    categoryLabel: '餐廳 / 居酒屋',
+    subCategory: '精緻居酒屋・炭火爐端燒',
+    address: '北海道札幌市中央区南5条西3丁目 ANAホリデイ・イン札幌すすきの B1F',
+    distance: '從飯店步行約 7 分鐘（ANA Holiday Inn 薄野地下一樓）',
+    hours: '晚餐 17:00 ～ 22:00 (L.O. 21:15)',
+    bookingPolicy: '建議預約（ebica 官方系統 / 一休.com 可線上預訂）',
+    highlight:
+      '沉穩低調的高級大人風居酒屋。主打北海道各港口當日產地直送刺身、炭火爐端燒時令魚與道地生啤酒，極具生活雜誌質感。',
+    groupTipFor6:
+      '設有舒適的掘式榻榻米多人座席，每人用餐時間上限 2 小時，下雪夜圍坐爐端燒格外溫暖。',
+    googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=炙屋+総本店+札幌',
+  },
+  {
+    id: 'gourmet-14',
+    name: '弟子屈拉麵 札幌らーめん横丁店',
+    nameJp: 'てしかがらーめん さっぽろらーめんよこちょうてん',
+    region: '札幌・薄野 (Susukino)',
+    categoryType: 'restaurant',
+    categoryLabel: '餐廳',
+    subCategory: '摩周湖甜味噌拉麵・宵夜名店',
+    address: '北海道札幌市中央区南5条西3丁目 元祖さっぽろラーメン横丁（N・グランデビル 1F）',
+    distance: '從飯店步行約 8 分鐘（薄野元祖拉麵橫丁內）',
+    hours: '平日 11:00～15:30、16:30～翌日 01:00 ｜ 週五六至 02:00',
+    bookingPolicy: '現場排隊票券機點餐（全店約 8 席吧台）',
+    highlight:
+      '來自道東弟子屈的傳奇拉麵。以摩周湖純淨名水、北海道大豆甜味噌與豚骨高湯細火熬煮，招牌「烤五花燒豚味噌拉麵」與「魚介醬油拉麵」香氣濃烈。',
+    groupTipFor6:
+      '店內僅有 8 個吧台座位。6 人同行請有拆成 2～3 組依序入座的心理準備，極為適合當作深夜暖身宵夜！',
+    googleMapsUrl:
+      'https://www.google.com/maps/search/?api=1&query=弟子屈ラーメン+札幌ラーメン横丁店',
+  },
+  {
+    id: 'gourmet-20',
+    name: '海味 はちきょう いくら御殿',
+    nameJp: 'うみ はちきょう いくらごてん',
+    region: '札幌・薄野 / 狸小路',
+    categoryType: 'restaurant',
+    categoryLabel: '餐廳 / 居酒屋',
+    subCategory: '元祖爆量鮭魚卵蓋飯・漁師料理',
+    address: '北海道札幌市中央区南3条西2丁目1-5 Tabist THE GREEN SAPPORO B1F',
+    distance: '從 Wyndham Garden 飯店步行約 6～7 分鐘（狸小路 2 丁目出口旁）',
+    hours: '週一至週六 18:00～24:00 (L.O. 23:00) ｜ 週日與假日 17:00～23:00 (L.O. 22:00)',
+    bookingPolicy: '強烈建議事先線上預約（官方 Toreta 系統，現場常客滿）',
+    highlight:
+      '全日本聲名遠播的名物元祖「つっこ飯（Tsukko Meshi）」！店員會圍在桌邊以渾厚宏亮的氣勢高喊「おいさー！おいさー！（Oisa! Oisa!）」，一杓杓將晶瑩剔透的特製醬漬鮭魚卵堆成小山直到溢出碗緣，儀式感與視覺震撼破表！知床羅臼產地直送刺身亦極高水準。（※注意：店規要求つっこ飯一粒都不能剩以示對漁民感恩）。',
+    groupTipFor6:
+      '【6人熱血聚會首選】店內掛滿大漁旗與漁師番屋木雕，氣氛熱血沸騰！6 人同行可點大份或中份つっこ飯共同見證「おいさー！」倒卵儀式，搭配當季刺身拼盤與花魚料理。強烈建議出發前一個月透過官網線上預約。',
+    googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=海味+はちきょう+いくら御殿',
+  },
+]

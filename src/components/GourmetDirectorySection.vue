@@ -1,108 +1,102 @@
 <script setup lang="ts">
-import { ref, computed } from 'vue'
-import { gourmetList } from '@/data/gourmetData'
+import { useGourmetFilter, regionFilters, categoryFilters } from '@/composables/useGourmetFilter'
+import GourmetCard from '@/components/GourmetCard.vue'
 
-const activeRegion = ref<'ALL' | 'OTARU' | 'SAPPORO'>('ALL')
-
-const filteredGourmet = computed(() => {
-  if (activeRegion.value === 'OTARU') {
-    return gourmetList.filter((item) => item.region.includes('小樽'))
-  }
-  if (activeRegion.value === 'SAPPORO') {
-    return gourmetList.filter((item) => item.region.includes('札幌'))
-  }
-  return gourmetList
-})
+const { activeRegion, activeCategory, searchQuery, filteredGourmet, getRegionCount, resetFilters } =
+  useGourmetFilter()
 </script>
 
 <template>
   <section id="gourmet" class="editorial-section">
     <div class="editorial-container">
       <div class="section-header">
-        <span class="section-label">CULINARY & SOUVENIRS</span>
-        <h2 class="section-title">美饌 ＆ 伴手禮指南</h2>
+        <span class="section-label">CULINARY & SOUVENIRS DIRECTORY</span>
+        <h2 class="section-title">北海道美饌 ＆ 伴手禮評選</h2>
         <p class="section-subtitle">
-          「在零下雪夜圍坐炭火烤肉，在石造倉庫品嚐雙層乳酪蛋糕。專為 6 人量身評選的在地名店。」
+          「在零下雪夜圍坐炭火烤肉，在百年石庫品嚐雙層乳酪蛋糕。專為 6 人量身評選的 22
+          間在地代表性名店。」
         </p>
       </div>
 
-      <!-- Region Filter Tabs -->
-      <div class="filter-tab-bar" role="tablist">
+      <!-- Control Bar: Region Tabs -->
+      <div class="filter-tab-bar" role="tablist" aria-label="地區快速篩選">
         <button
+          v-for="rf in regionFilters"
+          :key="rf.key"
           type="button"
           class="filter-btn"
-          :class="{ 'filter-active': activeRegion === 'ALL' }"
-          @click="activeRegion = 'ALL'"
+          :class="{ 'filter-active': activeRegion === rf.key }"
+          @click="activeRegion = rf.key"
         >
-          全區精選 ({{ gourmetList.length }})
+          {{ rf.label }} ({{ getRegionCount(rf.key) }})
         </button>
+      </div>
+
+      <!-- Secondary Controls: Category & Search Input -->
+      <div class="controls-row">
+        <!-- Category Filter Pills -->
+        <div class="category-pills">
+          <button
+            v-for="cf in categoryFilters"
+            :key="cf.key"
+            type="button"
+            class="cat-pill"
+            :class="{ 'cat-pill-active': activeCategory === cf.key }"
+            @click="activeCategory = cf.key"
+          >
+            {{ cf.label }}
+          </button>
+        </div>
+
+        <!-- Search Input -->
+        <div class="search-input-box">
+          <input
+            v-model="searchQuery"
+            type="text"
+            class="search-input"
+            placeholder="搜尋餐廳、料理或關鍵字（如：湯咖哩、壽司）..."
+            aria-label="搜尋餐廳名店"
+          />
+          <button
+            v-if="searchQuery"
+            type="button"
+            class="clear-btn"
+            aria-label="清除搜尋"
+            @click="searchQuery = ''"
+          >
+            ✕
+          </button>
+        </div>
+      </div>
+
+      <!-- Results Stats Header -->
+      <div class="results-stats">
+        <span class="stats-text">
+          已為您呈現 <strong>{{ filteredGourmet.length }}</strong> 間嚴選名店
+        </span>
         <button
+          v-if="activeRegion !== 'ALL' || activeCategory !== 'ALL' || searchQuery"
           type="button"
-          class="filter-btn"
-          :class="{ 'filter-active': activeRegion === 'OTARU' }"
-          @click="activeRegion = 'OTARU'"
+          class="reset-link"
+          @click="resetFilters"
         >
-          小樽港町 ({{ gourmetList.filter((i) => i.region.includes('小樽')).length }})
-        </button>
-        <button
-          type="button"
-          class="filter-btn"
-          :class="{ 'filter-active': activeRegion === 'SAPPORO' }"
-          @click="activeRegion = 'SAPPORO'"
-        >
-          札幌市區 ({{ gourmetList.filter((i) => i.region.includes('札幌')).length }})
+          重設所有篩選
         </button>
       </div>
 
       <!-- Cards Grid -->
-      <div class="gourmet-grid">
-        <div v-for="item in filteredGourmet" :key="item.id" class="gourmet-card">
-          <div class="gourmet-top">
-            <span class="gourmet-region-badge">{{ item.region }}</span>
-            <span class="gourmet-cat-tag">{{ item.categoryLabel }} · {{ item.subCategory }}</span>
-          </div>
+      <div v-if="filteredGourmet.length > 0" class="gourmet-grid anim-bounce-in">
+        <GourmetCard v-for="item in filteredGourmet" :key="item.id" :item="item" />
+      </div>
 
-          <h3 class="gourmet-name">{{ item.name }}</h3>
-          <h4 class="gourmet-jp">{{ item.nameJp }}</h4>
-
-          <p class="gourmet-highlight">{{ item.highlight }}</p>
-
-          <div class="gourmet-info-block">
-            <div class="info-line">
-              <span class="info-k">營業時段</span>
-              <span class="info-v">{{ item.hours }}</span>
-            </div>
-            <div class="info-line">
-              <span class="info-k">訂位政策</span>
-              <span class="info-v">{{ item.bookingPolicy }}</span>
-            </div>
-          </div>
-
-          <div class="group-tip-box">
-            <span class="group-tip-label">6 人同行攻略</span>
-            <p class="group-tip-text">{{ item.groupTipFor6 }}</p>
-          </div>
-
-          <div class="gourmet-link-row">
-            <a
-              :href="item.googleMapsUrl"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="maps-link"
-            >
-              <span>查看 Google 地圖導航</span>
-              <svg
-                width="14"
-                height="14"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-              >
-                <path d="M5 12h14M12 5l7 7-7 7" />
-              </svg>
-            </a>
-          </div>
+      <!-- Empty State -->
+      <div v-else class="empty-state">
+        <div class="empty-box">
+          <span class="empty-title">查無符合條件的名店</span>
+          <p class="empty-desc">
+            找不到符合「{{ searchQuery }}」的餐廳。請嘗試清除關鍵字或切換地區篩選。
+          </p>
+          <button type="button" class="empty-btn" @click="resetFilters">重設篩選條件</button>
         </div>
       </div>
     </div>
@@ -113,8 +107,8 @@ const filteredGourmet = computed(() => {
 .filter-tab-bar {
   display: flex;
   justify-content: center;
-  gap: 0.75rem;
-  margin-bottom: 2.5rem;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
   flex-wrap: wrap;
 }
 
@@ -122,21 +116,126 @@ const filteredGourmet = computed(() => {
   background-color: var(--color-cream-pure);
   border: 1px solid var(--color-mist-border);
   border-radius: 9999px;
-  padding: 0.4rem 1.1rem;
+  padding: 0.45rem 1.15rem;
   font-size: 0.82rem;
   color: var(--color-charcoal-light);
   cursor: pointer;
   transition: all 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
 }
 
-.filter-btn:hover {
-  border-color: var(--color-morandi-main);
+@media (hover: hover) and (pointer: fine) {
+  .filter-btn:hover:not(.filter-active) {
+    border-color: var(--color-morandi-main);
+    background-color: var(--color-cream-warm);
+  }
 }
 
 .filter-active {
-  background-color: var(--color-morandi-dark);
-  color: var(--color-cream-pure);
-  border-color: var(--color-morandi-dark);
+  background-color: var(--color-morandi-dark) !important;
+  color: var(--color-cream-pure) !important;
+  border-color: var(--color-morandi-dark) !important;
+  box-shadow: 0 2px 8px rgba(62, 81, 94, 0.18);
+}
+
+.controls-row {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  align-items: stretch;
+}
+
+@media (min-width: 768px) {
+  .controls-row {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+.category-pills {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.cat-pill {
+  background: transparent;
+  border: 1px dashed var(--color-mist-border);
+  padding: 0.3rem 0.75rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.78rem;
+  color: var(--color-mist-text);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.cat-pill:hover {
+  color: var(--color-charcoal-main);
+  border-color: var(--color-morandi-main);
+}
+
+.cat-pill-active {
+  background-color: var(--color-morandi-light);
+  color: var(--color-morandi-dark);
+  border-color: var(--color-morandi-main);
+  font-weight: 600;
+}
+
+.search-input-box {
+  position: relative;
+  min-width: 260px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 0.5rem 2rem 0.5rem 0.85rem;
+  font-size: 0.82rem;
+  border: 1px solid var(--color-mist-border);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-cream-pure);
+  color: var(--color-charcoal-main);
+  outline: none;
+  font-family: inherit;
+  transition: border-color 0.2s ease;
+}
+
+.search-input:focus {
+  border-color: var(--color-morandi-main);
+}
+
+.clear-btn {
+  position: absolute;
+  right: 0.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  color: var(--color-mist-text);
+  font-size: 0.85rem;
+  cursor: pointer;
+  padding: 0.2rem;
+}
+
+.results-stats {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--color-mist-light);
+  font-size: 0.82rem;
+  color: var(--color-charcoal-light);
+}
+
+.reset-link {
+  background: transparent;
+  border: none;
+  color: var(--color-morandi-main);
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: 0.78rem;
 }
 
 .gourmet-grid {
@@ -151,143 +250,47 @@ const filteredGourmet = computed(() => {
   }
 }
 
-.gourmet-card {
+.empty-state {
+  padding: 3.5rem 1rem;
+  text-align: center;
+}
+
+.empty-box {
   background-color: var(--color-cream-pure);
-  border: 1px solid var(--color-mist-border);
-  border-radius: var(--radius-sm);
-  padding: 1.5rem;
-  display: flex;
-  flex-direction: column;
-  box-shadow: 0 1px 4px rgba(36, 34, 32, 0.03);
-  transition:
-    transform 0.2s ease,
-    box-shadow 0.2s ease;
+  border: 1px dashed var(--color-mist-border);
+  border-radius: var(--radius-md);
+  padding: 2.5rem 1.5rem;
+  max-width: 480px;
+  margin: 0 auto;
 }
 
-.gourmet-card:hover {
-  transform: translateY(-2px);
-  box-shadow: var(--shadow-paper);
-}
-
-.gourmet-top {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 0.65rem;
-}
-
-.gourmet-region-badge {
-  font-size: 0.7rem;
-  letter-spacing: 0.1em;
-  color: var(--color-morandi-dark);
-  background-color: var(--color-morandi-light);
-  padding: 0.15rem 0.5rem;
-  border-radius: var(--radius-sm);
-  font-weight: 600;
-}
-
-.gourmet-cat-tag {
-  font-size: 0.72rem;
-  color: var(--color-mist-text);
-}
-
-.gourmet-name {
-  font-size: 1.25rem;
-  font-weight: 600;
-  color: var(--color-charcoal-main);
-  margin-bottom: 0.15rem;
-}
-
-.gourmet-jp {
-  font-family: var(--font-serif);
-  font-size: 0.82rem;
-  font-style: italic;
-  color: var(--color-mist-text);
-  margin-bottom: 0.85rem;
-}
-
-.gourmet-highlight {
-  font-size: 0.88rem;
-  line-height: 1.7;
-  color: var(--color-charcoal-light);
-  margin-bottom: 1rem;
-}
-
-.gourmet-info-block {
-  background-color: var(--color-cream-warm);
-  border: 1px solid var(--color-mist-border);
-  border-radius: var(--radius-sm);
-  padding: 0.65rem 0.85rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.35rem;
-  margin-bottom: 1rem;
-}
-
-.info-line {
-  display: flex;
-  flex-direction: column;
-  gap: 0.1rem;
-  font-size: 0.78rem;
-}
-
-@media (min-width: 480px) {
-  .info-line {
-    flex-direction: row;
-    gap: 0.75rem;
-  }
-}
-
-.info-k {
-  color: var(--color-mist-text);
-  min-width: 60px;
-}
-
-.info-v {
-  color: var(--color-charcoal-main);
-  font-weight: 500;
-}
-
-.group-tip-box {
-  background-color: #faf5ee;
-  border-left: 2px solid var(--color-amber-gold);
-  padding: 0.65rem 0.85rem;
-  margin-bottom: 1.25rem;
-  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
-  flex-grow: 1;
-}
-
-.group-tip-label {
+.empty-title {
   display: block;
-  font-size: 0.68rem;
-  letter-spacing: 0.1em;
-  color: var(--color-amber-gold);
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
   font-weight: 600;
-  text-transform: uppercase;
-  margin-bottom: 0.2rem;
-}
-
-.group-tip-text {
-  font-size: 0.82rem;
-  line-height: 1.6;
   color: var(--color-charcoal-main);
+  margin-bottom: 0.5rem;
 }
 
-.gourmet-link-row {
-  margin-top: auto;
+.empty-desc {
+  font-size: 0.88rem;
+  color: var(--color-mist-text);
+  margin-bottom: 1.25rem;
 }
 
-.maps-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
+.empty-btn {
+  background-color: var(--color-morandi-dark);
+  color: var(--color-cream-pure);
+  border: none;
+  padding: 0.5rem 1.25rem;
+  border-radius: var(--radius-sm);
   font-size: 0.82rem;
-  color: var(--color-morandi-main);
-  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
 }
 
-.maps-link:hover {
-  color: var(--color-charcoal-main);
-  text-decoration: underline;
+.empty-btn:hover {
+  opacity: 0.9;
 }
 </style>

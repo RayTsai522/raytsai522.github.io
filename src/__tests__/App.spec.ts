@@ -29,7 +29,46 @@ describe('App', () => {
     expect(wrapper.text()).toContain('出發前必辦清單')
 
     // Culinary
-    expect(wrapper.text()).toContain('美饌 ＆ 伴手禮指南')
+    expect(wrapper.text()).toContain('北海道美饌 ＆ 伴手禮評選')
+    expect(wrapper.text()).toContain('22')
+  })
+
+  it('filters gourmet items by region and keyword search', async () => {
+    const wrapper = mount(App)
+
+    // Initial total count
+    const initialCards = wrapper.findAll('.gourmet-card')
+    expect(initialCards.length).toBe(22)
+
+    // Filter by Otaru
+    const filterButtons = wrapper.findAll('.filter-btn')
+    const otaruBtn = filterButtons.find((btn) => btn.text().includes('小樽港町'))
+    expect(otaruBtn).toBeDefined()
+    await otaruBtn!.trigger('click')
+
+    const otaruCards = wrapper.findAll('.gourmet-card')
+    expect(otaruCards.length).toBe(7)
+
+    // Filter by Kotoni
+    const kotoniBtn = filterButtons.find((btn) => btn.text().includes('琴似民宿圈'))
+    expect(kotoniBtn).toBeDefined()
+    await kotoniBtn!.trigger('click')
+
+    const kotoniCards = wrapper.findAll('.gourmet-card')
+    expect(kotoniCards.length).toBe(1)
+    expect(wrapper.text()).toContain('いただきコッコちゃん')
+
+    // Reset back to ALL
+    const allBtn = filterButtons.find((btn) => btn.text().includes('全區精選'))
+    await allBtn!.trigger('click')
+
+    // Search keyword in input
+    const searchInput = wrapper.find('.search-input')
+    await searchInput.setValue('政壽司')
+
+    const searchedCards = wrapper.findAll('.gourmet-card')
+    expect(searchedCards.length).toBe(1)
+    expect(wrapper.text()).toContain('おたる政寿司')
   })
 
   it('allows day tab switching in DailyItinerarySection', async () => {

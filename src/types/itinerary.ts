@@ -76,6 +76,7 @@ export interface GourmetItem {
   name: string
   nameJp: string
   region: string
+  categoryType?: 'restaurant' | 'sweets' | 'souvenir'
   categoryLabel: string
   subCategory: string
   address: string

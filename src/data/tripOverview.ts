@@ -39,8 +39,7 @@ export const flightOutbound: FlightInfo = {
   flightNumber: 'IT 235',
   departure: { airport: '札幌新千歲 (CTS)', time: '11:55' },
   arrival: { airport: '台北桃園 (TPE)', time: '15:35' },
-  notes:
-    '琴似站搭 08:22 直達電車 51 分鐘直達機場 B1F。託運後至國內線',
+  notes: '琴似站搭 08:22 直達電車 51 分鐘直達機場 B1F。託運後至國內線',
   checkInCounter: '新千歲國際線航廈 3F 虎航櫃台（09:25 開櫃，11:10 嚴格關櫃）',
 }
 
